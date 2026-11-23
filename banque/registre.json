@@ -1,6 +1,6 @@
 {
  "Cade Cunningham": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": [
    {
     "fichier": "File:1 cade cunningham 2024.jpg",
@@ -69,7 +69,7 @@
   ]
  },
  "Shai Gilgeous-Alexander": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": [
    {
     "fichier": "File:2023-08-09 Deutschland gegen Kanada (Basketball-Länderspiel) by Sandro Halank–122.jpg",
@@ -346,7 +346,7 @@
   ]
  },
  "Victor Wembanyama": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": [
    {
     "fichier": "File:Victor Wembanyama NBA Paris Game.jpg",
@@ -409,7 +409,7 @@
     "visage_part": 0.41,
     "statut": "bonne",
     "note": 103.6,
-    "deja_utilisee": false,
+    "deja_utilisee": true,
     "rang": 4
    },
    {
@@ -425,7 +425,7 @@
     "visage_part": 0.127,
     "statut": "bonne",
     "note": 101.8,
-    "deja_utilisee": false,
+    "deja_utilisee": true,
     "rang": 5
    },
    {
@@ -559,7 +559,7 @@
   ]
  },
  "Nikola Jokić": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": [
    {
     "fichier": "File:Nikola Jokić and Jamal Murray parade.jpg",
@@ -596,7 +596,7 @@
   ]
  },
  "Luka Dončić": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": [
    {
     "fichier": "File:Luka Doncic Lakers Jarrett Allen Donovan Mitchell Cavaliers Jan 2026 (cropped).jpg",
@@ -729,7 +729,7 @@
   ]
  },
  "Giannis Antetokounmpo": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": [
    {
     "fichier": "File:Greece vs. Canada, 2024 Summer Olympic men's basketball, 2024-07-27 (131).jpg",
@@ -1102,7 +1102,7 @@
   ]
  },
  "Jayson Tatum": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": [
    {
     "fichier": "File:Celtics at Wizards 2024-12-020.jpg",
@@ -1315,7 +1315,7 @@
   ]
  },
  "Jaylen Brown": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": [
    {
     "fichier": "File:Celtics at Wizards 2024-12-015 (cropped).jpg",
@@ -1400,7 +1400,7 @@
   ]
  },
  "Anthony Edwards": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": [
    {
     "fichier": "File:AnthonyEdwards-byPhilipRomano.jpg",
@@ -1485,7 +1485,7 @@
   ]
  },
  "Stephen Curry": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": [
    {
     "fichier": "File:Booker and Curry, Paris 2024 Olympic Games.jpg",
@@ -1762,7 +1762,7 @@
   ]
  },
  "LeBron James": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": [
    {
     "fichier": "File:LeBron James, 25 November 2023 02 (cropped).jpg",
@@ -2151,7 +2151,7 @@
   ]
  },
  "Kevin Durant": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": [
    {
     "fichier": "File:Kevin Durant (2025 DC Open) 03.jpg",
@@ -2412,7 +2412,7 @@
   ]
  },
  "Donovan Mitchell": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": [
    {
     "fichier": "File:Josh Hart - 52977163784 (cropped).jpg",
@@ -2459,7 +2459,7 @@
     "visage_part": 0.235,
     "statut": "bonne",
     "note": 153.5,
-    "deja_utilisee": false,
+    "deja_utilisee": true,
     "rang": 3
    },
    {
@@ -2535,11 +2535,11 @@
     "hauteur": 8256,
     "page": "https://commons.wikimedia.org/wiki/File:Donovan_Mitchell_Cavs_Playoffs.jpg",
     "visages": 2,
-    "nettete": 528.1,
+    "nettete": 530.9,
     "visage_part": 0.135,
     "statut": "bonne",
-    "note": 125.0,
-    "deja_utilisee": false,
+    "note": 125.5,
+    "deja_utilisee": true,
     "rang": 8
    },
    {
@@ -2599,10 +2599,10 @@
     "hauteur": 8256,
     "page": "https://commons.wikimedia.org/wiki/File:Donovan_Mitchell_-_52977484738.jpg",
     "visages": 42,
-    "nettete": 108.4,
-    "visage_part": 0.059,
+    "nettete": 120.0,
+    "visage_part": 0.06,
     "statut": "bonne",
-    "note": 39.9,
+    "note": 42.0,
     "deja_utilisee": false,
     "rang": 12
    },
@@ -2639,22 +2639,6 @@
     "rang": 14
    },
    {
-    "fichier": "File:Donovan Mitchell '22.jpg",
-    "licence": "CC BY 2.0",
-    "auteur": "Erik Drost",
-    "date": "2022-12-06",
-    "largeur": 8256,
-    "hauteur": 5501,
-    "page": "https://commons.wikimedia.org/wiki/File:Donovan_Mitchell_%2722.jpg",
-    "visages": 3,
-    "nettete": 55.6,
-    "visage_part": 0.056,
-    "statut": "molle",
-    "note": 30.5,
-    "deja_utilisee": false,
-    "rang": 15
-   },
-   {
     "fichier": "File:Donovan Mitchell Newsome Celebrity Softball Game.jpg",
     "licence": "CC BY 2.0",
     "auteur": "Erik Drost",
@@ -2668,7 +2652,7 @@
     "statut": "molle",
     "note": 30.4,
     "deja_utilisee": false,
-    "rang": 16
+    "rang": 15
    },
    {
     "fichier": "File:Donovan Mitchell - 52977163784.jpg",
@@ -2683,6 +2667,22 @@
     "visage_part": 0.074,
     "statut": "molle",
     "note": 29.8,
+    "deja_utilisee": false,
+    "rang": 16
+   },
+   {
+    "fichier": "File:Donovan Mitchell '22.jpg",
+    "licence": "CC BY 2.0",
+    "auteur": "Erik Drost",
+    "date": "2022-12-06",
+    "largeur": 8256,
+    "hauteur": 5501,
+    "page": "https://commons.wikimedia.org/wiki/File:Donovan_Mitchell_%2722.jpg",
+    "visages": 3,
+    "nettete": 53.9,
+    "visage_part": 0.053,
+    "statut": "molle",
+    "note": 29.6,
     "deja_utilisee": false,
     "rang": 17
    },
@@ -2769,7 +2769,7 @@
   ]
  },
  "Jalen Brunson": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": [
    {
     "fichier": "File:Jalen Brunson (cropped).jpg",
@@ -2916,38 +2916,6 @@
     "rang": 9
    },
    {
-    "fichier": "File:Donovan Mitchell And Jalen Brunson.jpg",
-    "licence": "CC BY 2.0",
-    "auteur": "Erik Drost",
-    "date": "2023-04-26",
-    "largeur": 5504,
-    "hauteur": 8256,
-    "page": "https://commons.wikimedia.org/wiki/File:Donovan_Mitchell_And_Jalen_Brunson.jpg",
-    "visages": 13,
-    "nettete": 55.0,
-    "visage_part": 0.052,
-    "statut": "molle",
-    "note": 29.6,
-    "deja_utilisee": false,
-    "rang": 10
-   },
-   {
-    "fichier": "File:Donovan Mitchell and Jalen Brunson.jpg",
-    "licence": "CC BY 2.0",
-    "auteur": "Erik Drost",
-    "date": "2023-04-26",
-    "largeur": 8256,
-    "hauteur": 5503,
-    "page": "https://commons.wikimedia.org/wiki/File:Donovan_Mitchell_and_Jalen_Brunson.jpg",
-    "visages": 13,
-    "nettete": 55.0,
-    "visage_part": 0.052,
-    "statut": "molle",
-    "note": 29.6,
-    "deja_utilisee": false,
-    "rang": 11
-   },
-   {
     "fichier": "File:Isaac Okoro And Jalen Brunson.jpg",
     "licence": "CC BY 2.0",
     "auteur": "Erik Drost",
@@ -2960,6 +2928,38 @@
     "visage_part": 0.038,
     "statut": "molle",
     "note": 28.4,
+    "deja_utilisee": false,
+    "rang": 10
+   },
+   {
+    "fichier": "File:Donovan Mitchell And Jalen Brunson.jpg",
+    "licence": "CC BY 2.0",
+    "auteur": "Erik Drost",
+    "date": "2023-04-26",
+    "largeur": 5504,
+    "hauteur": 8256,
+    "page": "https://commons.wikimedia.org/wiki/File:Donovan_Mitchell_And_Jalen_Brunson.jpg",
+    "visages": 6,
+    "nettete": 12.0,
+    "visage_part": 0.073,
+    "statut": "molle",
+    "note": 26.6,
+    "deja_utilisee": false,
+    "rang": 11
+   },
+   {
+    "fichier": "File:Donovan Mitchell and Jalen Brunson.jpg",
+    "licence": "CC BY 2.0",
+    "auteur": "Erik Drost",
+    "date": "2023-04-26",
+    "largeur": 8256,
+    "hauteur": 5503,
+    "page": "https://commons.wikimedia.org/wiki/File:Donovan_Mitchell_and_Jalen_Brunson.jpg",
+    "visages": 6,
+    "nettete": 12.0,
+    "visage_part": 0.073,
+    "statut": "molle",
+    "note": 26.6,
     "deja_utilisee": false,
     "rang": 12
    },
@@ -2998,7 +2998,7 @@
   ]
  },
  "Karl-Anthony Towns": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": [
    {
     "fichier": "File:Karl-Anthony Towns and Hockey Character represented at the 2026 NYC Halloween Parade.jpg",
@@ -3051,7 +3051,7 @@
   ]
  },
  "Tyrese Haliburton": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": [
    {
     "fichier": "File:1 tyrese haliburton 2025 (cropped).jpg",
@@ -3104,7 +3104,7 @@
   ]
  },
  "Tyrese Maxey": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": [
    {
     "fichier": "File:1 tyrese maxey 2026 (cropped).jpg",
@@ -3141,7 +3141,7 @@
   ]
  },
  "Joel Embiid": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": [
    {
     "fichier": "File:LeBron James and Joel Embiid, Olympic Games 2024.jpg",
@@ -3194,7 +3194,7 @@
   ]
  },
  "Paul George": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": [
    {
     "fichier": "File:1 paul george 2026 (cropped) (cropped).jpg",
@@ -3613,6 +3613,22 @@
     "rang": 26
    },
    {
+    "fichier": "File:Plaque Allée Paul Langevin - Bussy-Saint-Georges (FR77) - 2025-08-01 - 2.jpg",
+    "licence": "CC BY-SA 4.0",
+    "auteur": "Chabe01",
+    "date": "2025-08-01",
+    "largeur": 4032,
+    "hauteur": 3024,
+    "page": "https://commons.wikimedia.org/wiki/File:Plaque_All%C3%A9e_Paul_Langevin_-_Bussy-Saint-Georges_(FR77)_-_2025-08-01_-_2.jpg",
+    "visages": 0,
+    "nettete": 0,
+    "visage_part": 0,
+    "statut": "sans visage",
+    "note": 10.0,
+    "deja_utilisee": false,
+    "rang": 27
+   },
+   {
     "fichier": "File:Plaque Place Paul Verlaine - Bussy-Saint-Georges (FR77) - 2025-08-01 - 2.jpg",
     "licence": "CC BY-SA 4.0",
     "auteur": "Chabe01",
@@ -3626,7 +3642,7 @@
     "statut": "sans visage",
     "note": 10.0,
     "deja_utilisee": false,
-    "rang": 27
+    "rang": 28
    },
    {
     "fichier": "File:Plaque Rue Paul Delouvrier - Bussy-Saint-Georges (FR77) - 2025-08-01 - 2.jpg",
@@ -3642,7 +3658,7 @@
     "statut": "sans visage",
     "note": 10.0,
     "deja_utilisee": false,
-    "rang": 28
+    "rang": 29
    },
    {
     "fichier": "File:Plaque Rue Paul Valéry - Bussy-Saint-Georges (FR77) - 2025-07-31 - 2.jpg",
@@ -3658,7 +3674,7 @@
     "statut": "sans visage",
     "note": 10.0,
     "deja_utilisee": false,
-    "rang": 29
+    "rang": 30
    },
    {
     "fichier": "File:Rue Paul Delouvrier - Bussy-Saint-Georges (FR77) - 2025-08-01 - 1.jpg",
@@ -3674,7 +3690,7 @@
     "statut": "sans visage",
     "note": 10.0,
     "deja_utilisee": false,
-    "rang": 30
+    "rang": 31
    },
    {
     "fichier": "File:Rue Paul Valéry - Bussy-Saint-Georges (FR77) - 2025-07-31 - 1.jpg",
@@ -3690,7 +3706,7 @@
     "statut": "sans visage",
     "note": 10.0,
     "deja_utilisee": false,
-    "rang": 31
+    "rang": 32
    },
    {
     "fichier": "File:Rue Paul Valéry - Bussy-Saint-Georges (FR77) - 2025-07-31 - 2.jpg",
@@ -3706,7 +3722,7 @@
     "statut": "sans visage",
     "note": 10.0,
     "deja_utilisee": false,
-    "rang": 32
+    "rang": 33
    },
    {
     "fichier": "File:Rue Paul Verlaine - Bussy-Saint-Georges (FR77) - 2025-08-01 - 1.jpg",
@@ -3722,7 +3738,7 @@
     "statut": "sans visage",
     "note": 10.0,
     "deja_utilisee": false,
-    "rang": 33
+    "rang": 34
    },
    {
     "fichier": "File:Rue Paul Verlaine - Bussy-Saint-Georges (FR77) - 2025-08-01 - 3.jpg",
@@ -3738,7 +3754,7 @@
     "statut": "sans visage",
     "note": 10.0,
     "deja_utilisee": false,
-    "rang": 34
+    "rang": 35
    },
    {
     "fichier": "File:Rue Paul Verlaine - Bussy-Saint-Georges (FR77) - 2025-08-01 - 4.jpg",
@@ -3748,22 +3764,6 @@
     "largeur": 4032,
     "hauteur": 3024,
     "page": "https://commons.wikimedia.org/wiki/File:Rue_Paul_Verlaine_-_Bussy-Saint-Georges_(FR77)_-_2025-08-01_-_4.jpg",
-    "visages": 0,
-    "nettete": 0,
-    "visage_part": 0,
-    "statut": "sans visage",
-    "note": 10.0,
-    "deja_utilisee": false,
-    "rang": 35
-   },
-   {
-    "fichier": "File:Plaque Allée Paul Langevin - Bussy-Saint-Georges (FR77) - 2025-08-01 - 2.jpg",
-    "licence": "CC BY-SA 4.0",
-    "auteur": "Chabe01",
-    "date": "2025-08-01",
-    "largeur": 4032,
-    "hauteur": 3024,
-    "page": "https://commons.wikimedia.org/wiki/File:Plaque_All%C3%A9e_Paul_Langevin_-_Bussy-Saint-Georges_(FR77)_-_2025-08-01_-_2.jpg",
     "visages": 0,
     "nettete": 0,
     "visage_part": 0,
@@ -3915,15 +3915,47 @@
     "note": 6.6,
     "deja_utilisee": false,
     "rang": 45
+   },
+   {
+    "fichier": "File:St Peter and St Paul, Fakenham (54) Emily Katherine and George Anthony Watson Memorial.jpg",
+    "licence": "CC BY 4.0",
+    "auteur": "Blackwater-Bradfield1900",
+    "date": "2026-11-21",
+    "largeur": 1536,
+    "hauteur": 2048,
+    "page": "https://commons.wikimedia.org/wiki/File:St_Peter_and_St_Paul%2C_Fakenham_(54)_Emily_Katherine_and_George_Anthony_Watson_Memorial.jpg",
+    "visages": 0,
+    "nettete": 0,
+    "visage_part": 0,
+    "statut": "sans visage",
+    "note": 5.1,
+    "deja_utilisee": false,
+    "rang": 46
+   },
+   {
+    "fichier": "File:St Peter and St Paul, Fakenham (55) Emily Katherine and George Anthony Watson Memorial.jpg",
+    "licence": "CC BY 4.0",
+    "auteur": "Blackwater-Bradfield1900",
+    "date": "2026-11-21",
+    "largeur": 1536,
+    "hauteur": 2048,
+    "page": "https://commons.wikimedia.org/wiki/File:St_Peter_and_St_Paul%2C_Fakenham_(55)_Emily_Katherine_and_George_Anthony_Watson_Memorial.jpg",
+    "visages": 0,
+    "nettete": 0,
+    "visage_part": 0,
+    "statut": "sans visage",
+    "note": 5.1,
+    "deja_utilisee": false,
+    "rang": 47
    }
   ]
  },
  "Ja Morant": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": []
  },
  "Devin Booker": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": [
    {
     "fichier": "File:Devin Booker, Olympic Games 2024.jpg",
@@ -3960,7 +3992,7 @@
   ]
  },
  "Anthony Davis": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": [
    {
     "fichier": "File:Max Strus - 53367373797.jpg",
@@ -4107,22 +4139,6 @@
     "rang": 9
    },
    {
-    "fichier": "File:Stephen Davis & Anthony Watson.jpg",
-    "licence": "CC BY-SA 4.0",
-    "auteur": "Gage Skidmore",
-    "date": "2025-07-10",
-    "largeur": 8192,
-    "hauteur": 5464,
-    "page": "https://commons.wikimedia.org/wiki/File:Stephen_Davis_%26_Anthony_Watson.jpg",
-    "visages": 2,
-    "nettete": 83.6,
-    "visage_part": 0.078,
-    "statut": "molle",
-    "note": 39.5,
-    "deja_utilisee": false,
-    "rang": 10
-   },
-   {
     "fichier": "File:Stephen Davis & Anthony Watson - 54670185601.jpg",
     "licence": "CC BY-SA 4.0",
     "auteur": "Gage Skidmore",
@@ -4136,7 +4152,7 @@
     "statut": "molle",
     "note": 38.4,
     "deja_utilisee": false,
-    "rang": 11
+    "rang": 10
    },
    {
     "fichier": "File:Stephen Davis & Anthony Watson (54814318578).jpg",
@@ -4152,7 +4168,7 @@
     "statut": "molle",
     "note": 36.4,
     "deja_utilisee": false,
-    "rang": 12
+    "rang": 11
    },
    {
     "fichier": "File:Anthony Watson & Stephen Davis.jpg",
@@ -4168,7 +4184,7 @@
     "statut": "molle",
     "note": 36.0,
     "deja_utilisee": false,
-    "rang": 13
+    "rang": 12
    },
    {
     "fichier": "File:Anthony Watson & Stephen Davis with attendee.jpg",
@@ -4184,7 +4200,7 @@
     "statut": "molle",
     "note": 35.9,
     "deja_utilisee": false,
-    "rang": 14
+    "rang": 13
    },
    {
     "fichier": "File:Stephen Davis & Anthony Watson (54814401690).jpg",
@@ -4200,7 +4216,7 @@
     "statut": "molle",
     "note": 35.0,
     "deja_utilisee": false,
-    "rang": 15
+    "rang": 14
    },
    {
     "fichier": "File:Donovan Mitchell (53368718915).jpg",
@@ -4216,7 +4232,7 @@
     "statut": "molle",
     "note": 31.4,
     "deja_utilisee": false,
-    "rang": 16
+    "rang": 15
    },
    {
     "fichier": "File:Max Strus - 53368589229.jpg",
@@ -4232,7 +4248,7 @@
     "statut": "molle",
     "note": 30.7,
     "deja_utilisee": false,
-    "rang": 17
+    "rang": 16
    },
    {
     "fichier": "File:Stephen Davis & Anthony Watson - 54670415018.jpg",
@@ -4247,6 +4263,22 @@
     "visage_part": 0.036,
     "statut": "molle",
     "note": 30.5,
+    "deja_utilisee": false,
+    "rang": 17
+   },
+   {
+    "fichier": "File:Stephen Davis & Anthony Watson.jpg",
+    "licence": "CC BY-SA 4.0",
+    "auteur": "Gage Skidmore",
+    "date": "2025-07-10",
+    "largeur": 8192,
+    "hauteur": 5464,
+    "page": "https://commons.wikimedia.org/wiki/File:Stephen_Davis_%26_Anthony_Watson.jpg",
+    "visages": 1,
+    "nettete": 1.0,
+    "visage_part": 0.048,
+    "statut": "molle",
+    "note": 29.8,
     "deja_utilisee": false,
     "rang": 18
    },
@@ -4413,15 +4445,15 @@
   ]
  },
  "Kawhi Leonard": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": []
  },
  "James Harden": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": []
  },
  "Jimmy Butler": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": [
    {
     "fichier": "File:Guests at the 2026 Met Gala 260.jpg",
@@ -4506,7 +4538,7 @@
   ]
  },
  "Bam Adebayo": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": [
    {
     "fichier": "File:Bam Adebayo at Miami Heat Family Festival in March 2023.jpg",
@@ -4527,7 +4559,7 @@
   ]
  },
  "De'Aaron Fox": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": [
    {
     "fichier": "File:De'Aaron Fox (cropped).jpg",
@@ -4580,11 +4612,11 @@
   ]
  },
  "Domantas Sabonis": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": []
  },
  "Alperen Şengün": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": [
    {
     "fichier": "File:1 alperen sengun.jpg",
@@ -4637,11 +4669,11 @@
   ]
  },
  "Paolo Banchero": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": []
  },
  "Franz Wagner": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": [
    {
     "fichier": "File:2023-08-09 Deutschland gegen Kanada (Basketball-Länderspiel) by Sandro Halank–147.jpg",
@@ -4672,7 +4704,7 @@
     "visage_part": 0.304,
     "statut": "bonne",
     "note": 169.6,
-    "deja_utilisee": false,
+    "deja_utilisee": true,
     "rang": 2
    },
    {
@@ -4704,7 +4736,7 @@
     "visage_part": 0.271,
     "statut": "bonne",
     "note": 168.0,
-    "deja_utilisee": false,
+    "deja_utilisee": true,
     "rang": 4
    },
    {
@@ -5430,11 +5462,11 @@
   ]
  },
  "Trae Young": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": []
  },
  "Jalen Williams": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": [
    {
     "fichier": "File:Jalen Williams OKCThunder 2025 NBA Cup (cropped) (cropped).jpg",
@@ -5487,19 +5519,19 @@
   ]
  },
  "Chet Holmgren": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": []
  },
  "Zion Williamson": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": []
  },
  "LaMelo Ball": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": []
  },
  "Evan Mobley": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": [
    {
     "fichier": "File:Josh Hart - 52977163784 (cropped).jpg",
@@ -5680,7 +5712,7 @@
   ]
  },
  "Darius Garland": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": [
    {
     "fichier": "File:Donovan Mitchell, Darius Garland, and Evan Mobley.jpg",
@@ -5717,7 +5749,7 @@
   ]
  },
  "Cooper Flagg": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": [
    {
     "fichier": "File:Duke and Wake Forest basketball game, 2025-03-03 Wake Forest Cooper Flagg dunking B.jpg",
@@ -5882,7 +5914,7 @@
   ]
  },
  "Stephon Castle": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": [
    {
     "fichier": "File:Stephon Castle in 2026 Western Conference Finals (cropped).jpg",
@@ -5935,7 +5967,7 @@
   ]
  },
  "Austin Reaves": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": [
    {
     "fichier": "File:Austin Reaves drives.jpg",
@@ -6004,7 +6036,7 @@
   ]
  },
  "Jamal Murray": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": [
    {
     "fichier": "File:Nikola Jokić and Jamal Murray parade.jpg",
@@ -6041,7 +6073,7 @@
   ]
  },
  "Kristaps Porziņģis": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": [
    {
     "fichier": "File:Kristaps Porziņģis 2022.jpg",
@@ -6126,15 +6158,15 @@
   ]
  },
  "Lauri Markkanen": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": []
  },
  "Scottie Barnes": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": []
  },
  "Rudy Gobert": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": [
    {
     "fichier": "File:Rudy Gobert at Quai54 2025 (1).jpg",
@@ -6331,7 +6363,7 @@
   ]
  },
  "Bilal Coulibaly": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": [
    {
     "fichier": "File:Bilal Coulibaly 2024.jpg",
@@ -6608,11 +6640,11 @@
   ]
  },
  "Alexandre Sarr": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": []
  },
  "Zaccharie Risacher": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": [
    {
     "fichier": "File:Zaccharie Risacher All Star Game (cropped).jpg",
@@ -6649,11 +6681,11 @@
   ]
  },
  "Tidjane Salaün": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": []
  },
  "Guerschon Yabusele": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": [
    {
     "fichier": "File:France vs. Spain (basketball) - August 16, 2025 (274).jpg",
@@ -6722,11 +6754,11 @@
   ]
  },
  "Nicolas Batum": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": []
  },
  "Moussa Diabaté": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": [
    {
     "fichier": "File:Bouba Angelo Mimiche Diabate Moussa Daraba.jpg",
@@ -6763,7 +6795,7 @@
   ]
  },
  "Ousmane Dieng": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": [
    {
     "fichier": "File:Ousmane Dieng - NBA G League.jpg",
@@ -6784,11 +6816,11 @@
   ]
  },
  "Sidy Cissoko": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": []
  },
  "Toumani Camara": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": [
    {
     "fichier": "File:Toumani Camara 2024 (cropped2).jpg",
@@ -6841,7 +6873,7 @@
   ]
  },
  "Ajay Mitchell": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": [
    {
     "fichier": "File:Ajay Mitchell OKCThunder 2025 at the NBA Cup.jpg",
@@ -6878,7 +6910,7 @@
   ]
  },
  "Nolan Traoré": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": [
    {
     "fichier": "File:All-Star Game LNB 2024 (570).jpg",
@@ -7139,7 +7171,7 @@
   ]
  },
  "Maxime Raynaud": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": [
    {
     "fichier": "File:Maxime Raynaud 01252026.jpg",
@@ -7176,7 +7208,7 @@
   ]
  },
  "Noah Penda": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": [
    {
     "fichier": "File:All-Star Game LNB 2024 (602).jpg",
@@ -7549,11 +7581,11 @@
   ]
  },
  "Joan Beringer": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": []
  },
  "Nadir Hifi": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": [
    {
     "fichier": "File:2024-10-29 ALBA Berlin gegen Paris Basketball (EuroLeague 2024-25) by Sandro Halank–061.jpg",
@@ -7568,7 +7600,7 @@
     "visage_part": 0.295,
     "statut": "bonne",
     "note": 170.0,
-    "deja_utilisee": false,
+    "deja_utilisee": true,
     "rang": 1
    },
    {
@@ -7664,7 +7696,7 @@
     "visage_part": 0.267,
     "statut": "bonne",
     "note": 152.1,
-    "deja_utilisee": false,
+    "deja_utilisee": true,
     "rang": 7
    },
    {
@@ -7820,7 +7852,7 @@
     "hauteur": 2521,
     "page": "https://commons.wikimedia.org/wiki/File:2024-10-29_ALBA_Berlin_gegen_Paris_Basketball_(EuroLeague_2024-25)_by_Sandro_Halank%E2%80%93111.jpg",
     "visages": 3,
-    "nettete": 1225.6,
+    "nettete": 1224.9,
     "visage_part": 0.114,
     "statut": "bonne",
     "note": 131.2,
@@ -11766,7 +11798,7 @@
   ]
  },
  "Kendrick Nunn": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": [
    {
     "fichier": "File:1 kendrick nunn.jpg",
@@ -11787,7 +11819,7 @@
   ]
  },
  "Sasha Vezenkov": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": [
    {
     "fichier": "File:Sasha Vezenkov 14 Olympiacos BC Euroleague 20261028 (1).JPG",
@@ -11984,7 +12016,7 @@
   ]
  },
  "Facundo Campazzo": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": [
    {
     "fichier": "File:Facundo Campazzo 7 Real Madrid Baloncesto Euroleague 20260929 (7).JPG",
@@ -12058,11 +12090,11 @@
     "largeur": 6000,
     "hauteur": 4000,
     "page": "https://commons.wikimedia.org/wiki/File:Facundo_Campazzo_-_2023.jpg",
-    "visages": 3,
-    "nettete": 884.7,
-    "visage_part": 0.186,
+    "visages": 4,
+    "nettete": 878.9,
+    "visage_part": 0.187,
     "statut": "bonne",
-    "note": 147.2,
+    "note": 147.4,
     "deja_utilisee": false,
     "rang": 5
    },
@@ -12075,28 +12107,12 @@
     "hauteur": 7008,
     "page": "https://commons.wikimedia.org/wiki/File:Facundo_Campazzo_7_Real_Madrid_Baloncesto_Euroleague_20260929_(6).JPG",
     "visages": 1,
-    "nettete": 631.9,
-    "visage_part": 0.119,
+    "nettete": 648.4,
+    "visage_part": 0.117,
     "statut": "bonne",
-    "note": 143.8,
+    "note": 143.4,
     "deja_utilisee": false,
     "rang": 6
-   },
-   {
-    "fichier": "File:Prigioni, Campazzo - 2023.jpg",
-    "licence": "Public domain",
-    "auteur": "FCBQ",
-    "date": "2023-07-25",
-    "largeur": 6000,
-    "hauteur": 4000,
-    "page": "https://commons.wikimedia.org/wiki/File:Prigioni%2C_Campazzo_-_2023.jpg",
-    "visages": 1,
-    "nettete": 588.6,
-    "visage_part": 0.127,
-    "statut": "bonne",
-    "note": 143.5,
-    "deja_utilisee": false,
-    "rang": 7
    },
    {
     "fichier": "File:Catalunya - Argentina (53070572607).jpg",
@@ -12112,6 +12128,22 @@
     "statut": "bonne",
     "note": 139.6,
     "deja_utilisee": false,
+    "rang": 7
+   },
+   {
+    "fichier": "File:Prigioni, Campazzo - 2023.jpg",
+    "licence": "Public domain",
+    "auteur": "FCBQ",
+    "date": "2023-07-25",
+    "largeur": 6000,
+    "hauteur": 4000,
+    "page": "https://commons.wikimedia.org/wiki/File:Prigioni%2C_Campazzo_-_2023.jpg",
+    "visages": 1,
+    "nettete": 540.3,
+    "visage_part": 0.125,
+    "statut": "bonne",
+    "note": 135.0,
+    "deja_utilisee": false,
     "rang": 8
    },
    {
@@ -12123,10 +12155,10 @@
     "hauteur": 3648,
     "page": "https://commons.wikimedia.org/wiki/File:Catalunya_-_Argentina_(53071426175).jpg",
     "visages": 3,
-    "nettete": 896.7,
-    "visage_part": 0.108,
+    "nettete": 924.8,
+    "visage_part": 0.109,
     "statut": "bonne",
-    "note": 131.6,
+    "note": 131.8,
     "deja_utilisee": false,
     "rang": 9
    },
@@ -12139,10 +12171,10 @@
     "hauteur": 4000,
     "page": "https://commons.wikimedia.org/wiki/File:Catalunya_-_Argentina_(53071150766).jpg",
     "visages": 17,
-    "nettete": 829.7,
-    "visage_part": 0.076,
+    "nettete": 790.4,
+    "visage_part": 0.075,
     "statut": "bonne",
-    "note": 125.2,
+    "note": 125.0,
     "deja_utilisee": false,
     "rang": 10
    },
@@ -12187,10 +12219,10 @@
     "hauteur": 3648,
     "page": "https://commons.wikimedia.org/wiki/File:Catalunya_-_Argentina_(53074737967).jpg",
     "visages": 2,
-    "nettete": 246.6,
-    "visage_part": 0.08,
+    "nettete": 241.1,
+    "visage_part": 0.081,
     "statut": "bonne",
-    "note": 67.1,
+    "note": 66.4,
     "deja_utilisee": false,
     "rang": 13
    },
@@ -12299,10 +12331,10 @@
     "hauteur": 3648,
     "page": "https://commons.wikimedia.org/wiki/File:Catalunya_-_Argentina_(53074737977).jpg",
     "visages": 4,
-    "nettete": 139.3,
+    "nettete": 133.8,
     "visage_part": 0.055,
     "statut": "bonne",
-    "note": 44.2,
+    "note": 43.3,
     "deja_utilisee": false,
     "rang": 20
    },
@@ -12315,7 +12347,7 @@
     "hauteur": 4000,
     "page": "https://commons.wikimedia.org/wiki/File:Catalunya_-_Argentina_(53071433755).jpg",
     "visages": 1,
-    "nettete": 97.4,
+    "nettete": 97.1,
     "visage_part": 0.066,
     "statut": "molle",
     "note": 49.4,
@@ -12331,10 +12363,10 @@
     "hauteur": 4000,
     "page": "https://commons.wikimedia.org/wiki/File:Catalunya_-_Argentina_(53072670480).jpg",
     "visages": 1,
-    "nettete": 73.4,
+    "nettete": 79.3,
     "visage_part": 0.052,
     "statut": "molle",
-    "note": 42.6,
+    "note": 43.6,
     "deja_utilisee": false,
     "rang": 22
    },
@@ -12347,10 +12379,10 @@
     "hauteur": 7008,
     "page": "https://commons.wikimedia.org/wiki/File:Facundo_Campazzo_7_Real_Madrid_Baloncesto_Euroleague_20260929_(1).JPG",
     "visages": 1,
-    "nettete": 61.6,
-    "visage_part": 0.058,
+    "nettete": 52.2,
+    "visage_part": 0.056,
     "statut": "molle",
-    "note": 41.9,
+    "note": 39.9,
     "deja_utilisee": false,
     "rang": 23
    },
@@ -12395,7 +12427,7 @@
     "hauteur": 4000,
     "page": "https://commons.wikimedia.org/wiki/File:Catalunya_-_Argentina_(53071194316).jpg",
     "visages": 2,
-    "nettete": 24.0,
+    "nettete": 24.1,
     "visage_part": 0.116,
     "statut": "molle",
     "note": 37.2,
@@ -12411,10 +12443,10 @@
     "hauteur": 4000,
     "page": "https://commons.wikimedia.org/wiki/File:Catalunya_-_Argentina_(53072458499).jpg",
     "visages": 1,
-    "nettete": 27.5,
-    "visage_part": 0.04,
+    "nettete": 20.5,
+    "visage_part": 0.039,
     "statut": "molle",
-    "note": 32.6,
+    "note": 31.2,
     "deja_utilisee": false,
     "rang": 27
    },
@@ -12427,7 +12459,7 @@
     "hauteur": 3720,
     "page": "https://commons.wikimedia.org/wiki/File:Catalunya_-_Argentina_(53071481405).jpg",
     "visages": 13,
-    "nettete": 45.3,
+    "nettete": 45.8,
     "visage_part": 0.063,
     "statut": "molle",
     "note": 30.2,
@@ -12442,11 +12474,11 @@
     "largeur": 6000,
     "hauteur": 4000,
     "page": "https://commons.wikimedia.org/wiki/File:Catalunya_-_Argentina_(53071550225).jpg",
-    "visages": 4,
-    "nettete": 8.5,
-    "visage_part": 0.089,
+    "visages": 3,
+    "nettete": 8.1,
+    "visage_part": 0.088,
     "statut": "molle",
-    "note": 29.2,
+    "note": 29.0,
     "deja_utilisee": false,
     "rang": 29
    },
@@ -12458,11 +12490,11 @@
     "largeur": 5472,
     "hauteur": 3648,
     "page": "https://commons.wikimedia.org/wiki/File:Catalunya_-_Argentina_(53071426310).jpg",
-    "visages": 2,
-    "nettete": 56.5,
+    "visages": 3,
+    "nettete": 56.0,
     "visage_part": 0.045,
     "statut": "molle",
-    "note": 28.4,
+    "note": 28.3,
     "deja_utilisee": false,
     "rang": 30
    },
@@ -12474,11 +12506,11 @@
     "largeur": 6000,
     "hauteur": 4000,
     "page": "https://commons.wikimedia.org/wiki/File:Catalunya_-_Argentina_(53071339599).jpg",
-    "visages": 23,
-    "nettete": 14.6,
+    "visages": 24,
+    "nettete": 16.2,
     "visage_part": 0.077,
     "statut": "molle",
-    "note": 27.8,
+    "note": 28.1,
     "deja_utilisee": false,
     "rang": 31
    },
@@ -12506,11 +12538,11 @@
     "largeur": 4672,
     "hauteur": 7008,
     "page": "https://commons.wikimedia.org/wiki/File:Facundo_Campazzo_7_Real_Madrid_Baloncesto_Euroleague_20260929_(5).JPG",
-    "visages": 21,
-    "nettete": 14.9,
+    "visages": 19,
+    "nettete": 15.3,
     "visage_part": 0.067,
     "statut": "molle",
-    "note": 25.9,
+    "note": 26.0,
     "deja_utilisee": false,
     "rang": 33
    },
@@ -12531,22 +12563,6 @@
     "rang": 34
    },
    {
-    "fichier": "File:Catalunya - Argentina (53071341309).jpg",
-    "licence": "Public domain",
-    "auteur": "FCBQ",
-    "date": "2023-07-25",
-    "largeur": 6000,
-    "hauteur": 4000,
-    "page": "https://commons.wikimedia.org/wiki/File:Catalunya_-_Argentina_(53071341309).jpg",
-    "visages": 8,
-    "nettete": 24.3,
-    "visage_part": 0.055,
-    "statut": "molle",
-    "note": 25.0,
-    "deja_utilisee": false,
-    "rang": 35
-   },
-   {
     "fichier": "File:Catalunya - Argentina (53071744325).jpg",
     "licence": "Public domain",
     "auteur": "FCBQ",
@@ -12560,7 +12576,7 @@
     "statut": "molle",
     "note": 24.6,
     "deja_utilisee": false,
-    "rang": 36
+    "rang": 35
    },
    {
     "fichier": "File:Catalunya - Argentina (53071222049).jpg",
@@ -12576,7 +12592,7 @@
     "statut": "molle",
     "note": 23.9,
     "deja_utilisee": false,
-    "rang": 37
+    "rang": 36
    },
    {
     "fichier": "File:Catalunya - Argentina (53070571617).jpg",
@@ -12592,7 +12608,7 @@
     "statut": "molle",
     "note": 21.3,
     "deja_utilisee": false,
-    "rang": 38
+    "rang": 37
    },
    {
     "fichier": "File:Catalunya - Argentina (53071387704).jpg",
@@ -12602,11 +12618,27 @@
     "largeur": 6000,
     "hauteur": 4000,
     "page": "https://commons.wikimedia.org/wiki/File:Catalunya_-_Argentina_(53071387704).jpg",
-    "visages": 17,
-    "nettete": 18.9,
-    "visage_part": 0.038,
+    "visages": 18,
+    "nettete": 4.7,
+    "visage_part": 0.047,
     "statut": "molle",
-    "note": 20.8,
+    "note": 20.2,
+    "deja_utilisee": false,
+    "rang": 38
+   },
+   {
+    "fichier": "File:Catalunya - Argentina (53071341309).jpg",
+    "licence": "Public domain",
+    "auteur": "FCBQ",
+    "date": "2023-07-25",
+    "largeur": 6000,
+    "hauteur": 4000,
+    "page": "https://commons.wikimedia.org/wiki/File:Catalunya_-_Argentina_(53071341309).jpg",
+    "visages": 7,
+    "nettete": 8.6,
+    "visage_part": 0.032,
+    "statut": "molle",
+    "note": 17.8,
     "deja_utilisee": false,
     "rang": 39
    },
@@ -12645,7 +12677,7 @@
   ]
  },
  "Mike James": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": [
    {
     "fichier": "File:Mike James (basketball, born 1990) 55 Anadolu Efes TBSL 20260927 (10).JPG",
@@ -12792,6 +12824,22 @@
     "rang": 9
    },
    {
+    "fichier": "File:Mike James (basketball, born 1990) 55 Anadolu Efes TBSL 20260927 (5).JPG",
+    "licence": "CC BY-SA 4.0",
+    "auteur": "User:Zafer",
+    "date": "2026-09-27",
+    "largeur": 4672,
+    "hauteur": 7008,
+    "page": "https://commons.wikimedia.org/wiki/File:Mike_James_(basketball%2C_born_1990)_55_Anadolu_Efes_TBSL_20260927_(5).JPG",
+    "visages": 7,
+    "nettete": 676.6,
+    "visage_part": 0.162,
+    "statut": "bonne",
+    "note": 142.4,
+    "deja_utilisee": false,
+    "rang": 10
+   },
+   {
     "fichier": "File:Mike James (basketball, born 1990) 55 Anadolu Efes Euroleague 20260929 (3).JPG",
     "licence": "CC BY-SA 4.0",
     "auteur": "User:Zafer",
@@ -12804,22 +12852,6 @@
     "visage_part": 0.149,
     "statut": "bonne",
     "note": 139.8,
-    "deja_utilisee": false,
-    "rang": 10
-   },
-   {
-    "fichier": "File:Mike James (basketball, born 1990) 55 Anadolu Efes TBSL 20260927 (5).JPG",
-    "licence": "CC BY-SA 4.0",
-    "auteur": "User:Zafer",
-    "date": "2026-09-27",
-    "largeur": 4672,
-    "hauteur": 7008,
-    "page": "https://commons.wikimedia.org/wiki/File:Mike_James_(basketball%2C_born_1990)_55_Anadolu_Efes_TBSL_20260927_(5).JPG",
-    "visages": 5,
-    "nettete": 549.0,
-    "visage_part": 0.146,
-    "statut": "bonne",
-    "note": 130.7,
     "deja_utilisee": false,
     "rang": 11
    },
@@ -12848,412 +12880,12 @@
     "hauteur": 7008,
     "page": "https://commons.wikimedia.org/wiki/File:Mike_James_(basketball%2C_born_1990)_55_Anadolu_Efes_Euroleague_20260929_(2).JPG",
     "visages": 2,
-    "nettete": 481.2,
-    "visage_part": 0.125,
+    "nettete": 443.5,
+    "visage_part": 0.124,
     "statut": "bonne",
-    "note": 115.2,
+    "note": 108.7,
     "deja_utilisee": false,
     "rang": 13
-   },
-   {
-    "fichier": "File:Family, friends, and former colleagues gathered to pay tribute to Brigadier General (Retired) James “Mike” Caldwell at the Camp Withycombe auditorium in Happy Valley, Oregon on December 13, 2025 - 1.jpg",
-    "licence": "CC BY 4.0",
-    "auteur": "Oregon National Guard",
-    "date": "2025-12-13",
-    "largeur": 8256,
-    "hauteur": 5504,
-    "page": "https://commons.wikimedia.org/wiki/File:Family%2C_friends%2C_and_former_colleagues_gathered_to_pay_tribute_to_Brigadier_General_(Retired)_James_%E2%80%9CMike%E2%80%9D_Caldwell_at_the_Camp_Withycombe_auditorium_in_Happy_Valley%2C_Oregon_on_December_13%2C_2025_-_1.jpg",
-    "visages": 3,
-    "nettete": 479.1,
-    "visage_part": 0.087,
-    "statut": "bonne",
-    "note": 107.2,
-    "deja_utilisee": false,
-    "rang": 14
-   },
-   {
-    "fichier": "File:Family, friends, and former colleagues gathered to pay tribute to Brigadier General (Retired) James “Mike” Caldwell at the Camp Withycombe auditorium in Happy Valley, Oregon on December 13, 2025 - 10.jpg",
-    "licence": "CC BY 4.0",
-    "auteur": "Oregon National Guard",
-    "date": "2025-12-13",
-    "largeur": 8256,
-    "hauteur": 5504,
-    "page": "https://commons.wikimedia.org/wiki/File:Family%2C_friends%2C_and_former_colleagues_gathered_to_pay_tribute_to_Brigadier_General_(Retired)_James_%E2%80%9CMike%E2%80%9D_Caldwell_at_the_Camp_Withycombe_auditorium_in_Happy_Valley%2C_Oregon_on_December_13%2C_2025_-_10.jpg",
-    "visages": 3,
-    "nettete": 479.1,
-    "visage_part": 0.087,
-    "statut": "bonne",
-    "note": 107.2,
-    "deja_utilisee": false,
-    "rang": 15
-   },
-   {
-    "fichier": "File:Family, friends, and former colleagues gathered to pay tribute to Brigadier General (Retired) James “Mike” Caldwell at the Camp Withycombe auditorium in Happy Valley, Oregon on December 13, 2025 - 11.jpg",
-    "licence": "CC BY 4.0",
-    "auteur": "Oregon National Guard",
-    "date": "2025-12-13",
-    "largeur": 8256,
-    "hauteur": 5504,
-    "page": "https://commons.wikimedia.org/wiki/File:Family%2C_friends%2C_and_former_colleagues_gathered_to_pay_tribute_to_Brigadier_General_(Retired)_James_%E2%80%9CMike%E2%80%9D_Caldwell_at_the_Camp_Withycombe_auditorium_in_Happy_Valley%2C_Oregon_on_December_13%2C_2025_-_11.jpg",
-    "visages": 3,
-    "nettete": 479.1,
-    "visage_part": 0.087,
-    "statut": "bonne",
-    "note": 107.2,
-    "deja_utilisee": false,
-    "rang": 16
-   },
-   {
-    "fichier": "File:Family, friends, and former colleagues gathered to pay tribute to Brigadier General (Retired) James “Mike” Caldwell at the Camp Withycombe auditorium in Happy Valley, Oregon on December 13, 2025 - 12.jpg",
-    "licence": "CC BY 4.0",
-    "auteur": "Oregon National Guard",
-    "date": "2025-12-13",
-    "largeur": 8256,
-    "hauteur": 5504,
-    "page": "https://commons.wikimedia.org/wiki/File:Family%2C_friends%2C_and_former_colleagues_gathered_to_pay_tribute_to_Brigadier_General_(Retired)_James_%E2%80%9CMike%E2%80%9D_Caldwell_at_the_Camp_Withycombe_auditorium_in_Happy_Valley%2C_Oregon_on_December_13%2C_2025_-_12.jpg",
-    "visages": 3,
-    "nettete": 479.1,
-    "visage_part": 0.087,
-    "statut": "bonne",
-    "note": 107.2,
-    "deja_utilisee": false,
-    "rang": 17
-   },
-   {
-    "fichier": "File:Family, friends, and former colleagues gathered to pay tribute to Brigadier General (Retired) James “Mike” Caldwell at the Camp Withycombe auditorium in Happy Valley, Oregon on December 13, 2025 - 13.jpg",
-    "licence": "CC BY 4.0",
-    "auteur": "Oregon National Guard",
-    "date": "2025-12-13",
-    "largeur": 8256,
-    "hauteur": 5504,
-    "page": "https://commons.wikimedia.org/wiki/File:Family%2C_friends%2C_and_former_colleagues_gathered_to_pay_tribute_to_Brigadier_General_(Retired)_James_%E2%80%9CMike%E2%80%9D_Caldwell_at_the_Camp_Withycombe_auditorium_in_Happy_Valley%2C_Oregon_on_December_13%2C_2025_-_13.jpg",
-    "visages": 3,
-    "nettete": 479.1,
-    "visage_part": 0.087,
-    "statut": "bonne",
-    "note": 107.2,
-    "deja_utilisee": false,
-    "rang": 18
-   },
-   {
-    "fichier": "File:Family, friends, and former colleagues gathered to pay tribute to Brigadier General (Retired) James “Mike” Caldwell at the Camp Withycombe auditorium in Happy Valley, Oregon on December 13, 2025 - 14.jpg",
-    "licence": "CC BY 4.0",
-    "auteur": "Oregon National Guard",
-    "date": "2025-12-13",
-    "largeur": 8256,
-    "hauteur": 5504,
-    "page": "https://commons.wikimedia.org/wiki/File:Family%2C_friends%2C_and_former_colleagues_gathered_to_pay_tribute_to_Brigadier_General_(Retired)_James_%E2%80%9CMike%E2%80%9D_Caldwell_at_the_Camp_Withycombe_auditorium_in_Happy_Valley%2C_Oregon_on_December_13%2C_2025_-_14.jpg",
-    "visages": 3,
-    "nettete": 479.1,
-    "visage_part": 0.087,
-    "statut": "bonne",
-    "note": 107.2,
-    "deja_utilisee": false,
-    "rang": 19
-   },
-   {
-    "fichier": "File:Family, friends, and former colleagues gathered to pay tribute to Brigadier General (Retired) James “Mike” Caldwell at the Camp Withycombe auditorium in Happy Valley, Oregon on December 13, 2025 - 16.jpg",
-    "licence": "CC BY 4.0",
-    "auteur": "Oregon National Guard",
-    "date": "2025-12-13",
-    "largeur": 8256,
-    "hauteur": 5504,
-    "page": "https://commons.wikimedia.org/wiki/File:Family%2C_friends%2C_and_former_colleagues_gathered_to_pay_tribute_to_Brigadier_General_(Retired)_James_%E2%80%9CMike%E2%80%9D_Caldwell_at_the_Camp_Withycombe_auditorium_in_Happy_Valley%2C_Oregon_on_December_13%2C_2025_-_16.jpg",
-    "visages": 3,
-    "nettete": 479.1,
-    "visage_part": 0.087,
-    "statut": "bonne",
-    "note": 107.2,
-    "deja_utilisee": false,
-    "rang": 20
-   },
-   {
-    "fichier": "File:Family, friends, and former colleagues gathered to pay tribute to Brigadier General (Retired) James “Mike” Caldwell at the Camp Withycombe auditorium in Happy Valley, Oregon on December 13, 2025 - 18.jpg",
-    "licence": "CC BY 4.0",
-    "auteur": "Oregon National Guard",
-    "date": "2025-12-13",
-    "largeur": 8256,
-    "hauteur": 5504,
-    "page": "https://commons.wikimedia.org/wiki/File:Family%2C_friends%2C_and_former_colleagues_gathered_to_pay_tribute_to_Brigadier_General_(Retired)_James_%E2%80%9CMike%E2%80%9D_Caldwell_at_the_Camp_Withycombe_auditorium_in_Happy_Valley%2C_Oregon_on_December_13%2C_2025_-_18.jpg",
-    "visages": 3,
-    "nettete": 479.1,
-    "visage_part": 0.087,
-    "statut": "bonne",
-    "note": 107.2,
-    "deja_utilisee": false,
-    "rang": 21
-   },
-   {
-    "fichier": "File:Family, friends, and former colleagues gathered to pay tribute to Brigadier General (Retired) James “Mike” Caldwell at the Camp Withycombe auditorium in Happy Valley, Oregon on December 13, 2025 - 19.jpg",
-    "licence": "CC BY 4.0",
-    "auteur": "Oregon National Guard",
-    "date": "2025-12-13",
-    "largeur": 8256,
-    "hauteur": 5504,
-    "page": "https://commons.wikimedia.org/wiki/File:Family%2C_friends%2C_and_former_colleagues_gathered_to_pay_tribute_to_Brigadier_General_(Retired)_James_%E2%80%9CMike%E2%80%9D_Caldwell_at_the_Camp_Withycombe_auditorium_in_Happy_Valley%2C_Oregon_on_December_13%2C_2025_-_19.jpg",
-    "visages": 3,
-    "nettete": 479.1,
-    "visage_part": 0.087,
-    "statut": "bonne",
-    "note": 107.2,
-    "deja_utilisee": false,
-    "rang": 22
-   },
-   {
-    "fichier": "File:Family, friends, and former colleagues gathered to pay tribute to Brigadier General (Retired) James “Mike” Caldwell at the Camp Withycombe auditorium in Happy Valley, Oregon on December 13, 2025 - 2.jpg",
-    "licence": "CC BY 4.0",
-    "auteur": "Oregon National Guard",
-    "date": "2025-12-13",
-    "largeur": 8256,
-    "hauteur": 5504,
-    "page": "https://commons.wikimedia.org/wiki/File:Family%2C_friends%2C_and_former_colleagues_gathered_to_pay_tribute_to_Brigadier_General_(Retired)_James_%E2%80%9CMike%E2%80%9D_Caldwell_at_the_Camp_Withycombe_auditorium_in_Happy_Valley%2C_Oregon_on_December_13%2C_2025_-_2.jpg",
-    "visages": 3,
-    "nettete": 479.1,
-    "visage_part": 0.087,
-    "statut": "bonne",
-    "note": 107.2,
-    "deja_utilisee": false,
-    "rang": 23
-   },
-   {
-    "fichier": "File:Family, friends, and former colleagues gathered to pay tribute to Brigadier General (Retired) James “Mike” Caldwell at the Camp Withycombe auditorium in Happy Valley, Oregon on December 13, 2025 - 20.jpg",
-    "licence": "CC BY 4.0",
-    "auteur": "Oregon National Guard",
-    "date": "2025-12-13",
-    "largeur": 8256,
-    "hauteur": 5504,
-    "page": "https://commons.wikimedia.org/wiki/File:Family%2C_friends%2C_and_former_colleagues_gathered_to_pay_tribute_to_Brigadier_General_(Retired)_James_%E2%80%9CMike%E2%80%9D_Caldwell_at_the_Camp_Withycombe_auditorium_in_Happy_Valley%2C_Oregon_on_December_13%2C_2025_-_20.jpg",
-    "visages": 3,
-    "nettete": 479.1,
-    "visage_part": 0.087,
-    "statut": "bonne",
-    "note": 107.2,
-    "deja_utilisee": false,
-    "rang": 24
-   },
-   {
-    "fichier": "File:Family, friends, and former colleagues gathered to pay tribute to Brigadier General (Retired) James “Mike” Caldwell at the Camp Withycombe auditorium in Happy Valley, Oregon on December 13, 2025 - 21.jpg",
-    "licence": "CC BY 4.0",
-    "auteur": "Oregon National Guard",
-    "date": "2025-12-13",
-    "largeur": 8256,
-    "hauteur": 5504,
-    "page": "https://commons.wikimedia.org/wiki/File:Family%2C_friends%2C_and_former_colleagues_gathered_to_pay_tribute_to_Brigadier_General_(Retired)_James_%E2%80%9CMike%E2%80%9D_Caldwell_at_the_Camp_Withycombe_auditorium_in_Happy_Valley%2C_Oregon_on_December_13%2C_2025_-_21.jpg",
-    "visages": 3,
-    "nettete": 479.1,
-    "visage_part": 0.087,
-    "statut": "bonne",
-    "note": 107.2,
-    "deja_utilisee": false,
-    "rang": 25
-   },
-   {
-    "fichier": "File:Family, friends, and former colleagues gathered to pay tribute to Brigadier General (Retired) James “Mike” Caldwell at the Camp Withycombe auditorium in Happy Valley, Oregon on December 13, 2025 - 22.jpg",
-    "licence": "CC BY 4.0",
-    "auteur": "Oregon National Guard",
-    "date": "2025-12-13",
-    "largeur": 8256,
-    "hauteur": 5504,
-    "page": "https://commons.wikimedia.org/wiki/File:Family%2C_friends%2C_and_former_colleagues_gathered_to_pay_tribute_to_Brigadier_General_(Retired)_James_%E2%80%9CMike%E2%80%9D_Caldwell_at_the_Camp_Withycombe_auditorium_in_Happy_Valley%2C_Oregon_on_December_13%2C_2025_-_22.jpg",
-    "visages": 3,
-    "nettete": 479.1,
-    "visage_part": 0.087,
-    "statut": "bonne",
-    "note": 107.2,
-    "deja_utilisee": false,
-    "rang": 26
-   },
-   {
-    "fichier": "File:Family, friends, and former colleagues gathered to pay tribute to Brigadier General (Retired) James “Mike” Caldwell at the Camp Withycombe auditorium in Happy Valley, Oregon on December 13, 2025 - 23.jpg",
-    "licence": "CC BY 4.0",
-    "auteur": "Oregon National Guard",
-    "date": "2025-12-13",
-    "largeur": 8256,
-    "hauteur": 5504,
-    "page": "https://commons.wikimedia.org/wiki/File:Family%2C_friends%2C_and_former_colleagues_gathered_to_pay_tribute_to_Brigadier_General_(Retired)_James_%E2%80%9CMike%E2%80%9D_Caldwell_at_the_Camp_Withycombe_auditorium_in_Happy_Valley%2C_Oregon_on_December_13%2C_2025_-_23.jpg",
-    "visages": 3,
-    "nettete": 479.1,
-    "visage_part": 0.087,
-    "statut": "bonne",
-    "note": 107.2,
-    "deja_utilisee": false,
-    "rang": 27
-   },
-   {
-    "fichier": "File:Family, friends, and former colleagues gathered to pay tribute to Brigadier General (Retired) James “Mike” Caldwell at the Camp Withycombe auditorium in Happy Valley, Oregon on December 13, 2025 - 24.jpg",
-    "licence": "CC BY 4.0",
-    "auteur": "Oregon National Guard",
-    "date": "2025-12-13",
-    "largeur": 8256,
-    "hauteur": 5504,
-    "page": "https://commons.wikimedia.org/wiki/File:Family%2C_friends%2C_and_former_colleagues_gathered_to_pay_tribute_to_Brigadier_General_(Retired)_James_%E2%80%9CMike%E2%80%9D_Caldwell_at_the_Camp_Withycombe_auditorium_in_Happy_Valley%2C_Oregon_on_December_13%2C_2025_-_24.jpg",
-    "visages": 3,
-    "nettete": 479.1,
-    "visage_part": 0.087,
-    "statut": "bonne",
-    "note": 107.2,
-    "deja_utilisee": false,
-    "rang": 28
-   },
-   {
-    "fichier": "File:Family, friends, and former colleagues gathered to pay tribute to Brigadier General (Retired) James “Mike” Caldwell at the Camp Withycombe auditorium in Happy Valley, Oregon on December 13, 2025 - 25.jpg",
-    "licence": "CC BY 4.0",
-    "auteur": "Oregon National Guard",
-    "date": "2025-12-13",
-    "largeur": 8256,
-    "hauteur": 5504,
-    "page": "https://commons.wikimedia.org/wiki/File:Family%2C_friends%2C_and_former_colleagues_gathered_to_pay_tribute_to_Brigadier_General_(Retired)_James_%E2%80%9CMike%E2%80%9D_Caldwell_at_the_Camp_Withycombe_auditorium_in_Happy_Valley%2C_Oregon_on_December_13%2C_2025_-_25.jpg",
-    "visages": 3,
-    "nettete": 479.1,
-    "visage_part": 0.087,
-    "statut": "bonne",
-    "note": 107.2,
-    "deja_utilisee": false,
-    "rang": 29
-   },
-   {
-    "fichier": "File:Family, friends, and former colleagues gathered to pay tribute to Brigadier General (Retired) James “Mike” Caldwell at the Camp Withycombe auditorium in Happy Valley, Oregon on December 13, 2025 - 26.jpg",
-    "licence": "CC BY 4.0",
-    "auteur": "Oregon National Guard",
-    "date": "2025-12-13",
-    "largeur": 8256,
-    "hauteur": 5504,
-    "page": "https://commons.wikimedia.org/wiki/File:Family%2C_friends%2C_and_former_colleagues_gathered_to_pay_tribute_to_Brigadier_General_(Retired)_James_%E2%80%9CMike%E2%80%9D_Caldwell_at_the_Camp_Withycombe_auditorium_in_Happy_Valley%2C_Oregon_on_December_13%2C_2025_-_26.jpg",
-    "visages": 3,
-    "nettete": 479.1,
-    "visage_part": 0.087,
-    "statut": "bonne",
-    "note": 107.2,
-    "deja_utilisee": false,
-    "rang": 30
-   },
-   {
-    "fichier": "File:Family, friends, and former colleagues gathered to pay tribute to Brigadier General (Retired) James “Mike” Caldwell at the Camp Withycombe auditorium in Happy Valley, Oregon on December 13, 2025 - 27.jpg",
-    "licence": "CC BY 4.0",
-    "auteur": "Oregon National Guard",
-    "date": "2025-12-13",
-    "largeur": 8256,
-    "hauteur": 5504,
-    "page": "https://commons.wikimedia.org/wiki/File:Family%2C_friends%2C_and_former_colleagues_gathered_to_pay_tribute_to_Brigadier_General_(Retired)_James_%E2%80%9CMike%E2%80%9D_Caldwell_at_the_Camp_Withycombe_auditorium_in_Happy_Valley%2C_Oregon_on_December_13%2C_2025_-_27.jpg",
-    "visages": 3,
-    "nettete": 479.1,
-    "visage_part": 0.087,
-    "statut": "bonne",
-    "note": 107.2,
-    "deja_utilisee": false,
-    "rang": 31
-   },
-   {
-    "fichier": "File:Family, friends, and former colleagues gathered to pay tribute to Brigadier General (Retired) James “Mike” Caldwell at the Camp Withycombe auditorium in Happy Valley, Oregon on December 13, 2025 - 28.jpg",
-    "licence": "CC BY 4.0",
-    "auteur": "Oregon National Guard",
-    "date": "2025-12-13",
-    "largeur": 8256,
-    "hauteur": 5504,
-    "page": "https://commons.wikimedia.org/wiki/File:Family%2C_friends%2C_and_former_colleagues_gathered_to_pay_tribute_to_Brigadier_General_(Retired)_James_%E2%80%9CMike%E2%80%9D_Caldwell_at_the_Camp_Withycombe_auditorium_in_Happy_Valley%2C_Oregon_on_December_13%2C_2025_-_28.jpg",
-    "visages": 3,
-    "nettete": 479.1,
-    "visage_part": 0.087,
-    "statut": "bonne",
-    "note": 107.2,
-    "deja_utilisee": false,
-    "rang": 32
-   },
-   {
-    "fichier": "File:Family, friends, and former colleagues gathered to pay tribute to Brigadier General (Retired) James “Mike” Caldwell at the Camp Withycombe auditorium in Happy Valley, Oregon on December 13, 2025 - 3.jpg",
-    "licence": "CC BY 4.0",
-    "auteur": "Oregon National Guard",
-    "date": "2025-12-13",
-    "largeur": 8256,
-    "hauteur": 5504,
-    "page": "https://commons.wikimedia.org/wiki/File:Family%2C_friends%2C_and_former_colleagues_gathered_to_pay_tribute_to_Brigadier_General_(Retired)_James_%E2%80%9CMike%E2%80%9D_Caldwell_at_the_Camp_Withycombe_auditorium_in_Happy_Valley%2C_Oregon_on_December_13%2C_2025_-_3.jpg",
-    "visages": 3,
-    "nettete": 479.1,
-    "visage_part": 0.087,
-    "statut": "bonne",
-    "note": 107.2,
-    "deja_utilisee": false,
-    "rang": 33
-   },
-   {
-    "fichier": "File:Family, friends, and former colleagues gathered to pay tribute to Brigadier General (Retired) James “Mike” Caldwell at the Camp Withycombe auditorium in Happy Valley, Oregon on December 13, 2025 - 5.jpg",
-    "licence": "CC BY 4.0",
-    "auteur": "Oregon National Guard",
-    "date": "2025-12-13",
-    "largeur": 8256,
-    "hauteur": 5504,
-    "page": "https://commons.wikimedia.org/wiki/File:Family%2C_friends%2C_and_former_colleagues_gathered_to_pay_tribute_to_Brigadier_General_(Retired)_James_%E2%80%9CMike%E2%80%9D_Caldwell_at_the_Camp_Withycombe_auditorium_in_Happy_Valley%2C_Oregon_on_December_13%2C_2025_-_5.jpg",
-    "visages": 3,
-    "nettete": 479.1,
-    "visage_part": 0.087,
-    "statut": "bonne",
-    "note": 107.2,
-    "deja_utilisee": false,
-    "rang": 34
-   },
-   {
-    "fichier": "File:Family, friends, and former colleagues gathered to pay tribute to Brigadier General (Retired) James “Mike” Caldwell at the Camp Withycombe auditorium in Happy Valley, Oregon on December 13, 2025 - 6.jpg",
-    "licence": "CC BY 4.0",
-    "auteur": "Oregon National Guard",
-    "date": "2025-12-13",
-    "largeur": 8256,
-    "hauteur": 5504,
-    "page": "https://commons.wikimedia.org/wiki/File:Family%2C_friends%2C_and_former_colleagues_gathered_to_pay_tribute_to_Brigadier_General_(Retired)_James_%E2%80%9CMike%E2%80%9D_Caldwell_at_the_Camp_Withycombe_auditorium_in_Happy_Valley%2C_Oregon_on_December_13%2C_2025_-_6.jpg",
-    "visages": 3,
-    "nettete": 479.1,
-    "visage_part": 0.087,
-    "statut": "bonne",
-    "note": 107.2,
-    "deja_utilisee": false,
-    "rang": 35
-   },
-   {
-    "fichier": "File:Family, friends, and former colleagues gathered to pay tribute to Brigadier General (Retired) James “Mike” Caldwell at the Camp Withycombe auditorium in Happy Valley, Oregon on December 13, 2025 - 7.jpg",
-    "licence": "CC BY 4.0",
-    "auteur": "Oregon National Guard",
-    "date": "2025-12-13",
-    "largeur": 8256,
-    "hauteur": 5504,
-    "page": "https://commons.wikimedia.org/wiki/File:Family%2C_friends%2C_and_former_colleagues_gathered_to_pay_tribute_to_Brigadier_General_(Retired)_James_%E2%80%9CMike%E2%80%9D_Caldwell_at_the_Camp_Withycombe_auditorium_in_Happy_Valley%2C_Oregon_on_December_13%2C_2025_-_7.jpg",
-    "visages": 3,
-    "nettete": 479.1,
-    "visage_part": 0.087,
-    "statut": "bonne",
-    "note": 107.2,
-    "deja_utilisee": false,
-    "rang": 36
-   },
-   {
-    "fichier": "File:Family, friends, and former colleagues gathered to pay tribute to Brigadier General (Retired) James “Mike” Caldwell at the Camp Withycombe auditorium in Happy Valley, Oregon on December 13, 2025 - 8.jpg",
-    "licence": "CC BY 4.0",
-    "auteur": "Oregon National Guard",
-    "date": "2025-12-13",
-    "largeur": 8256,
-    "hauteur": 5504,
-    "page": "https://commons.wikimedia.org/wiki/File:Family%2C_friends%2C_and_former_colleagues_gathered_to_pay_tribute_to_Brigadier_General_(Retired)_James_%E2%80%9CMike%E2%80%9D_Caldwell_at_the_Camp_Withycombe_auditorium_in_Happy_Valley%2C_Oregon_on_December_13%2C_2025_-_8.jpg",
-    "visages": 3,
-    "nettete": 479.1,
-    "visage_part": 0.087,
-    "statut": "bonne",
-    "note": 107.2,
-    "deja_utilisee": false,
-    "rang": 37
-   },
-   {
-    "fichier": "File:Family, friends, and former colleagues gathered to pay tribute to Brigadier General (Retired) James “Mike” Caldwell at the Camp Withycombe auditorium in Happy Valley, Oregon on December 13, 2025 - 9.jpg",
-    "licence": "CC BY 4.0",
-    "auteur": "Oregon National Guard",
-    "date": "2025-12-13",
-    "largeur": 8256,
-    "hauteur": 5504,
-    "page": "https://commons.wikimedia.org/wiki/File:Family%2C_friends%2C_and_former_colleagues_gathered_to_pay_tribute_to_Brigadier_General_(Retired)_James_%E2%80%9CMike%E2%80%9D_Caldwell_at_the_Camp_Withycombe_auditorium_in_Happy_Valley%2C_Oregon_on_December_13%2C_2025_-_9.jpg",
-    "visages": 3,
-    "nettete": 479.1,
-    "visage_part": 0.087,
-    "statut": "bonne",
-    "note": 107.2,
-    "deja_utilisee": false,
-    "rang": 38
    },
    {
     "fichier": "File:Mike James (basketball, born 1990) 55 Anadolu Efes TBSL 20260927 (6).JPG",
@@ -13269,7 +12901,7 @@
     "statut": "bonne",
     "note": 89.7,
     "deja_utilisee": false,
-    "rang": 39
+    "rang": 14
    },
    {
     "fichier": "File:Mike James (basketball, born 1990) 55 Anadolu Efes Euroleague 20260929 (1).JPG",
@@ -13285,7 +12917,7 @@
     "statut": "bonne",
     "note": 81.2,
     "deja_utilisee": false,
-    "rang": 40
+    "rang": 15
    },
    {
     "fichier": "File:Mike James (basketball, born 1990) 55 Anadolu Efes TBSL 20260927 (7).JPG",
@@ -13301,7 +12933,7 @@
     "statut": "bonne",
     "note": 71.8,
     "deja_utilisee": false,
-    "rang": 41
+    "rang": 16
    },
    {
     "fichier": "File:Mike James (basketball, born 1990) 55 Anadolu Efes Euroleague 20260929 (6).JPG",
@@ -13317,7 +12949,7 @@
     "statut": "bonne",
     "note": 57.9,
     "deja_utilisee": false,
-    "rang": 42
+    "rang": 17
    },
    {
     "fichier": "File:Mike James (basketball, born 1990) 55 Anadolu Efes TBSL 20260927 (2).JPG",
@@ -13333,7 +12965,7 @@
     "statut": "bonne",
     "note": 50.0,
     "deja_utilisee": false,
-    "rang": 43
+    "rang": 18
    },
    {
     "fichier": "File:Mike James (basketball, born 1990) 55 Anadolu Efes Euroleague 20260929 (8).JPG",
@@ -13349,7 +12981,7 @@
     "statut": "bonne",
     "note": 48.4,
     "deja_utilisee": false,
-    "rang": 44
+    "rang": 19
    },
    {
     "fichier": "File:Mike James (basketball, born 1990) 55 Anadolu Efes TBSL 20260927 (1).JPG",
@@ -13365,71 +12997,7 @@
     "statut": "bonne",
     "note": 41.3,
     "deja_utilisee": false,
-    "rang": 45
-   },
-   {
-    "fichier": "File:Family, friends, and former colleagues gathered to pay tribute to Brigadier General (Retired) James “Mike” Caldwell at the Camp Withycombe auditorium in Happy Valley, Oregon on December 13, 2025 - 15.jpg",
-    "licence": "CC BY 4.0",
-    "auteur": "Oregon National Guard",
-    "date": "2025-12-13",
-    "largeur": 1500,
-    "hauteur": 1000,
-    "page": "https://commons.wikimedia.org/wiki/File:Family%2C_friends%2C_and_former_colleagues_gathered_to_pay_tribute_to_Brigadier_General_(Retired)_James_%E2%80%9CMike%E2%80%9D_Caldwell_at_the_Camp_Withycombe_auditorium_in_Happy_Valley%2C_Oregon_on_December_13%2C_2025_-_15.jpg",
-    "visages": 3,
-    "nettete": 479.1,
-    "visage_part": 0.087,
-    "statut": "trop petite",
-    "note": 100.6,
-    "deja_utilisee": false,
-    "rang": 46
-   },
-   {
-    "fichier": "File:Family, friends, and former colleagues gathered to pay tribute to Brigadier General (Retired) James “Mike” Caldwell at the Camp Withycombe auditorium in Happy Valley, Oregon on December 13, 2025 - 17.jpg",
-    "licence": "CC BY 4.0",
-    "auteur": "Oregon National Guard",
-    "date": "2025-12-13",
-    "largeur": 1500,
-    "hauteur": 1000,
-    "page": "https://commons.wikimedia.org/wiki/File:Family%2C_friends%2C_and_former_colleagues_gathered_to_pay_tribute_to_Brigadier_General_(Retired)_James_%E2%80%9CMike%E2%80%9D_Caldwell_at_the_Camp_Withycombe_auditorium_in_Happy_Valley%2C_Oregon_on_December_13%2C_2025_-_17.jpg",
-    "visages": 3,
-    "nettete": 479.1,
-    "visage_part": 0.087,
-    "statut": "trop petite",
-    "note": 100.6,
-    "deja_utilisee": false,
-    "rang": 47
-   },
-   {
-    "fichier": "File:Family, friends, and former colleagues gathered to pay tribute to Brigadier General (Retired) James “Mike” Caldwell at the Camp Withycombe auditorium in Happy Valley, Oregon on December 13, 2025 - 29.jpg",
-    "licence": "CC BY 4.0",
-    "auteur": "Oregon National Guard",
-    "date": "2025-12-13",
-    "largeur": 1500,
-    "hauteur": 1000,
-    "page": "https://commons.wikimedia.org/wiki/File:Family%2C_friends%2C_and_former_colleagues_gathered_to_pay_tribute_to_Brigadier_General_(Retired)_James_%E2%80%9CMike%E2%80%9D_Caldwell_at_the_Camp_Withycombe_auditorium_in_Happy_Valley%2C_Oregon_on_December_13%2C_2025_-_29.jpg",
-    "visages": 3,
-    "nettete": 479.1,
-    "visage_part": 0.087,
-    "statut": "trop petite",
-    "note": 100.6,
-    "deja_utilisee": false,
-    "rang": 48
-   },
-   {
-    "fichier": "File:Family, friends, and former colleagues gathered to pay tribute to Brigadier General (Retired) James “Mike” Caldwell at the Camp Withycombe auditorium in Happy Valley, Oregon on December 13, 2025 - 4.jpg",
-    "licence": "CC BY 4.0",
-    "auteur": "Oregon National Guard",
-    "date": "2025-12-13",
-    "largeur": 1500,
-    "hauteur": 1000,
-    "page": "https://commons.wikimedia.org/wiki/File:Family%2C_friends%2C_and_former_colleagues_gathered_to_pay_tribute_to_Brigadier_General_(Retired)_James_%E2%80%9CMike%E2%80%9D_Caldwell_at_the_Camp_Withycombe_auditorium_in_Happy_Valley%2C_Oregon_on_December_13%2C_2025_-_4.jpg",
-    "visages": 3,
-    "nettete": 479.1,
-    "visage_part": 0.087,
-    "statut": "trop petite",
-    "note": 100.6,
-    "deja_utilisee": false,
-    "rang": 49
+    "rang": 20
    },
    {
     "fichier": "File:All-Star Game LNB 2024 (471) (Mike James).jpg",
@@ -13445,7 +13013,7 @@
     "statut": "trop petite",
     "note": 58.8,
     "deja_utilisee": false,
-    "rang": 50
+    "rang": 21
    },
    {
     "fichier": "File:Mike James (basketball, born 1990) 55 Anadolu Efes TBSL 20260927 (13).JPG",
@@ -13461,7 +13029,7 @@
     "statut": "molle",
     "note": 51.4,
     "deja_utilisee": false,
-    "rang": 51
+    "rang": 22
    },
    {
     "fichier": "File:Mike James (basketball, born 1990) 55 Anadolu Efes TBSL 20260927 (8).JPG",
@@ -13477,7 +13045,407 @@
     "statut": "molle",
     "note": 47.5,
     "deja_utilisee": false,
-    "rang": 52
+    "rang": 23
+   },
+   {
+    "fichier": "File:Family, friends, and former colleagues gathered to pay tribute to Brigadier General (Retired) James “Mike” Caldwell at the Camp Withycombe auditorium in Happy Valley, Oregon on December 13, 2025 - 1.jpg",
+    "licence": "CC BY 4.0",
+    "auteur": "Oregon National Guard",
+    "date": "2025-12-13",
+    "largeur": 8256,
+    "hauteur": 5504,
+    "page": "https://commons.wikimedia.org/wiki/File:Family%2C_friends%2C_and_former_colleagues_gathered_to_pay_tribute_to_Brigadier_General_(Retired)_James_%E2%80%9CMike%E2%80%9D_Caldwell_at_the_Camp_Withycombe_auditorium_in_Happy_Valley%2C_Oregon_on_December_13%2C_2025_-_1.jpg",
+    "visages": 1,
+    "nettete": 37.2,
+    "visage_part": 0.05,
+    "statut": "molle",
+    "note": 36.2,
+    "deja_utilisee": false,
+    "rang": 24
+   },
+   {
+    "fichier": "File:Family, friends, and former colleagues gathered to pay tribute to Brigadier General (Retired) James “Mike” Caldwell at the Camp Withycombe auditorium in Happy Valley, Oregon on December 13, 2025 - 10.jpg",
+    "licence": "CC BY 4.0",
+    "auteur": "Oregon National Guard",
+    "date": "2025-12-13",
+    "largeur": 8256,
+    "hauteur": 5504,
+    "page": "https://commons.wikimedia.org/wiki/File:Family%2C_friends%2C_and_former_colleagues_gathered_to_pay_tribute_to_Brigadier_General_(Retired)_James_%E2%80%9CMike%E2%80%9D_Caldwell_at_the_Camp_Withycombe_auditorium_in_Happy_Valley%2C_Oregon_on_December_13%2C_2025_-_10.jpg",
+    "visages": 1,
+    "nettete": 37.2,
+    "visage_part": 0.05,
+    "statut": "molle",
+    "note": 36.2,
+    "deja_utilisee": false,
+    "rang": 25
+   },
+   {
+    "fichier": "File:Family, friends, and former colleagues gathered to pay tribute to Brigadier General (Retired) James “Mike” Caldwell at the Camp Withycombe auditorium in Happy Valley, Oregon on December 13, 2025 - 11.jpg",
+    "licence": "CC BY 4.0",
+    "auteur": "Oregon National Guard",
+    "date": "2025-12-13",
+    "largeur": 8256,
+    "hauteur": 5504,
+    "page": "https://commons.wikimedia.org/wiki/File:Family%2C_friends%2C_and_former_colleagues_gathered_to_pay_tribute_to_Brigadier_General_(Retired)_James_%E2%80%9CMike%E2%80%9D_Caldwell_at_the_Camp_Withycombe_auditorium_in_Happy_Valley%2C_Oregon_on_December_13%2C_2025_-_11.jpg",
+    "visages": 1,
+    "nettete": 37.2,
+    "visage_part": 0.05,
+    "statut": "molle",
+    "note": 36.2,
+    "deja_utilisee": false,
+    "rang": 26
+   },
+   {
+    "fichier": "File:Family, friends, and former colleagues gathered to pay tribute to Brigadier General (Retired) James “Mike” Caldwell at the Camp Withycombe auditorium in Happy Valley, Oregon on December 13, 2025 - 12.jpg",
+    "licence": "CC BY 4.0",
+    "auteur": "Oregon National Guard",
+    "date": "2025-12-13",
+    "largeur": 8256,
+    "hauteur": 5504,
+    "page": "https://commons.wikimedia.org/wiki/File:Family%2C_friends%2C_and_former_colleagues_gathered_to_pay_tribute_to_Brigadier_General_(Retired)_James_%E2%80%9CMike%E2%80%9D_Caldwell_at_the_Camp_Withycombe_auditorium_in_Happy_Valley%2C_Oregon_on_December_13%2C_2025_-_12.jpg",
+    "visages": 1,
+    "nettete": 37.2,
+    "visage_part": 0.05,
+    "statut": "molle",
+    "note": 36.2,
+    "deja_utilisee": false,
+    "rang": 27
+   },
+   {
+    "fichier": "File:Family, friends, and former colleagues gathered to pay tribute to Brigadier General (Retired) James “Mike” Caldwell at the Camp Withycombe auditorium in Happy Valley, Oregon on December 13, 2025 - 13.jpg",
+    "licence": "CC BY 4.0",
+    "auteur": "Oregon National Guard",
+    "date": "2025-12-13",
+    "largeur": 8256,
+    "hauteur": 5504,
+    "page": "https://commons.wikimedia.org/wiki/File:Family%2C_friends%2C_and_former_colleagues_gathered_to_pay_tribute_to_Brigadier_General_(Retired)_James_%E2%80%9CMike%E2%80%9D_Caldwell_at_the_Camp_Withycombe_auditorium_in_Happy_Valley%2C_Oregon_on_December_13%2C_2025_-_13.jpg",
+    "visages": 1,
+    "nettete": 37.2,
+    "visage_part": 0.05,
+    "statut": "molle",
+    "note": 36.2,
+    "deja_utilisee": false,
+    "rang": 28
+   },
+   {
+    "fichier": "File:Family, friends, and former colleagues gathered to pay tribute to Brigadier General (Retired) James “Mike” Caldwell at the Camp Withycombe auditorium in Happy Valley, Oregon on December 13, 2025 - 14.jpg",
+    "licence": "CC BY 4.0",
+    "auteur": "Oregon National Guard",
+    "date": "2025-12-13",
+    "largeur": 8256,
+    "hauteur": 5504,
+    "page": "https://commons.wikimedia.org/wiki/File:Family%2C_friends%2C_and_former_colleagues_gathered_to_pay_tribute_to_Brigadier_General_(Retired)_James_%E2%80%9CMike%E2%80%9D_Caldwell_at_the_Camp_Withycombe_auditorium_in_Happy_Valley%2C_Oregon_on_December_13%2C_2025_-_14.jpg",
+    "visages": 1,
+    "nettete": 37.2,
+    "visage_part": 0.05,
+    "statut": "molle",
+    "note": 36.2,
+    "deja_utilisee": false,
+    "rang": 29
+   },
+   {
+    "fichier": "File:Family, friends, and former colleagues gathered to pay tribute to Brigadier General (Retired) James “Mike” Caldwell at the Camp Withycombe auditorium in Happy Valley, Oregon on December 13, 2025 - 16.jpg",
+    "licence": "CC BY 4.0",
+    "auteur": "Oregon National Guard",
+    "date": "2025-12-13",
+    "largeur": 8256,
+    "hauteur": 5504,
+    "page": "https://commons.wikimedia.org/wiki/File:Family%2C_friends%2C_and_former_colleagues_gathered_to_pay_tribute_to_Brigadier_General_(Retired)_James_%E2%80%9CMike%E2%80%9D_Caldwell_at_the_Camp_Withycombe_auditorium_in_Happy_Valley%2C_Oregon_on_December_13%2C_2025_-_16.jpg",
+    "visages": 1,
+    "nettete": 37.2,
+    "visage_part": 0.05,
+    "statut": "molle",
+    "note": 36.2,
+    "deja_utilisee": false,
+    "rang": 30
+   },
+   {
+    "fichier": "File:Family, friends, and former colleagues gathered to pay tribute to Brigadier General (Retired) James “Mike” Caldwell at the Camp Withycombe auditorium in Happy Valley, Oregon on December 13, 2025 - 18.jpg",
+    "licence": "CC BY 4.0",
+    "auteur": "Oregon National Guard",
+    "date": "2025-12-13",
+    "largeur": 8256,
+    "hauteur": 5504,
+    "page": "https://commons.wikimedia.org/wiki/File:Family%2C_friends%2C_and_former_colleagues_gathered_to_pay_tribute_to_Brigadier_General_(Retired)_James_%E2%80%9CMike%E2%80%9D_Caldwell_at_the_Camp_Withycombe_auditorium_in_Happy_Valley%2C_Oregon_on_December_13%2C_2025_-_18.jpg",
+    "visages": 1,
+    "nettete": 37.2,
+    "visage_part": 0.05,
+    "statut": "molle",
+    "note": 36.2,
+    "deja_utilisee": false,
+    "rang": 31
+   },
+   {
+    "fichier": "File:Family, friends, and former colleagues gathered to pay tribute to Brigadier General (Retired) James “Mike” Caldwell at the Camp Withycombe auditorium in Happy Valley, Oregon on December 13, 2025 - 19.jpg",
+    "licence": "CC BY 4.0",
+    "auteur": "Oregon National Guard",
+    "date": "2025-12-13",
+    "largeur": 8256,
+    "hauteur": 5504,
+    "page": "https://commons.wikimedia.org/wiki/File:Family%2C_friends%2C_and_former_colleagues_gathered_to_pay_tribute_to_Brigadier_General_(Retired)_James_%E2%80%9CMike%E2%80%9D_Caldwell_at_the_Camp_Withycombe_auditorium_in_Happy_Valley%2C_Oregon_on_December_13%2C_2025_-_19.jpg",
+    "visages": 1,
+    "nettete": 37.2,
+    "visage_part": 0.05,
+    "statut": "molle",
+    "note": 36.2,
+    "deja_utilisee": false,
+    "rang": 32
+   },
+   {
+    "fichier": "File:Family, friends, and former colleagues gathered to pay tribute to Brigadier General (Retired) James “Mike” Caldwell at the Camp Withycombe auditorium in Happy Valley, Oregon on December 13, 2025 - 2.jpg",
+    "licence": "CC BY 4.0",
+    "auteur": "Oregon National Guard",
+    "date": "2025-12-13",
+    "largeur": 8256,
+    "hauteur": 5504,
+    "page": "https://commons.wikimedia.org/wiki/File:Family%2C_friends%2C_and_former_colleagues_gathered_to_pay_tribute_to_Brigadier_General_(Retired)_James_%E2%80%9CMike%E2%80%9D_Caldwell_at_the_Camp_Withycombe_auditorium_in_Happy_Valley%2C_Oregon_on_December_13%2C_2025_-_2.jpg",
+    "visages": 1,
+    "nettete": 37.2,
+    "visage_part": 0.05,
+    "statut": "molle",
+    "note": 36.2,
+    "deja_utilisee": false,
+    "rang": 33
+   },
+   {
+    "fichier": "File:Family, friends, and former colleagues gathered to pay tribute to Brigadier General (Retired) James “Mike” Caldwell at the Camp Withycombe auditorium in Happy Valley, Oregon on December 13, 2025 - 20.jpg",
+    "licence": "CC BY 4.0",
+    "auteur": "Oregon National Guard",
+    "date": "2025-12-13",
+    "largeur": 8256,
+    "hauteur": 5504,
+    "page": "https://commons.wikimedia.org/wiki/File:Family%2C_friends%2C_and_former_colleagues_gathered_to_pay_tribute_to_Brigadier_General_(Retired)_James_%E2%80%9CMike%E2%80%9D_Caldwell_at_the_Camp_Withycombe_auditorium_in_Happy_Valley%2C_Oregon_on_December_13%2C_2025_-_20.jpg",
+    "visages": 1,
+    "nettete": 37.2,
+    "visage_part": 0.05,
+    "statut": "molle",
+    "note": 36.2,
+    "deja_utilisee": false,
+    "rang": 34
+   },
+   {
+    "fichier": "File:Family, friends, and former colleagues gathered to pay tribute to Brigadier General (Retired) James “Mike” Caldwell at the Camp Withycombe auditorium in Happy Valley, Oregon on December 13, 2025 - 21.jpg",
+    "licence": "CC BY 4.0",
+    "auteur": "Oregon National Guard",
+    "date": "2025-12-13",
+    "largeur": 8256,
+    "hauteur": 5504,
+    "page": "https://commons.wikimedia.org/wiki/File:Family%2C_friends%2C_and_former_colleagues_gathered_to_pay_tribute_to_Brigadier_General_(Retired)_James_%E2%80%9CMike%E2%80%9D_Caldwell_at_the_Camp_Withycombe_auditorium_in_Happy_Valley%2C_Oregon_on_December_13%2C_2025_-_21.jpg",
+    "visages": 1,
+    "nettete": 37.2,
+    "visage_part": 0.05,
+    "statut": "molle",
+    "note": 36.2,
+    "deja_utilisee": false,
+    "rang": 35
+   },
+   {
+    "fichier": "File:Family, friends, and former colleagues gathered to pay tribute to Brigadier General (Retired) James “Mike” Caldwell at the Camp Withycombe auditorium in Happy Valley, Oregon on December 13, 2025 - 22.jpg",
+    "licence": "CC BY 4.0",
+    "auteur": "Oregon National Guard",
+    "date": "2025-12-13",
+    "largeur": 8256,
+    "hauteur": 5504,
+    "page": "https://commons.wikimedia.org/wiki/File:Family%2C_friends%2C_and_former_colleagues_gathered_to_pay_tribute_to_Brigadier_General_(Retired)_James_%E2%80%9CMike%E2%80%9D_Caldwell_at_the_Camp_Withycombe_auditorium_in_Happy_Valley%2C_Oregon_on_December_13%2C_2025_-_22.jpg",
+    "visages": 1,
+    "nettete": 37.2,
+    "visage_part": 0.05,
+    "statut": "molle",
+    "note": 36.2,
+    "deja_utilisee": false,
+    "rang": 36
+   },
+   {
+    "fichier": "File:Family, friends, and former colleagues gathered to pay tribute to Brigadier General (Retired) James “Mike” Caldwell at the Camp Withycombe auditorium in Happy Valley, Oregon on December 13, 2025 - 23.jpg",
+    "licence": "CC BY 4.0",
+    "auteur": "Oregon National Guard",
+    "date": "2025-12-13",
+    "largeur": 8256,
+    "hauteur": 5504,
+    "page": "https://commons.wikimedia.org/wiki/File:Family%2C_friends%2C_and_former_colleagues_gathered_to_pay_tribute_to_Brigadier_General_(Retired)_James_%E2%80%9CMike%E2%80%9D_Caldwell_at_the_Camp_Withycombe_auditorium_in_Happy_Valley%2C_Oregon_on_December_13%2C_2025_-_23.jpg",
+    "visages": 1,
+    "nettete": 37.2,
+    "visage_part": 0.05,
+    "statut": "molle",
+    "note": 36.2,
+    "deja_utilisee": false,
+    "rang": 37
+   },
+   {
+    "fichier": "File:Family, friends, and former colleagues gathered to pay tribute to Brigadier General (Retired) James “Mike” Caldwell at the Camp Withycombe auditorium in Happy Valley, Oregon on December 13, 2025 - 24.jpg",
+    "licence": "CC BY 4.0",
+    "auteur": "Oregon National Guard",
+    "date": "2025-12-13",
+    "largeur": 8256,
+    "hauteur": 5504,
+    "page": "https://commons.wikimedia.org/wiki/File:Family%2C_friends%2C_and_former_colleagues_gathered_to_pay_tribute_to_Brigadier_General_(Retired)_James_%E2%80%9CMike%E2%80%9D_Caldwell_at_the_Camp_Withycombe_auditorium_in_Happy_Valley%2C_Oregon_on_December_13%2C_2025_-_24.jpg",
+    "visages": 1,
+    "nettete": 37.2,
+    "visage_part": 0.05,
+    "statut": "molle",
+    "note": 36.2,
+    "deja_utilisee": false,
+    "rang": 38
+   },
+   {
+    "fichier": "File:Family, friends, and former colleagues gathered to pay tribute to Brigadier General (Retired) James “Mike” Caldwell at the Camp Withycombe auditorium in Happy Valley, Oregon on December 13, 2025 - 25.jpg",
+    "licence": "CC BY 4.0",
+    "auteur": "Oregon National Guard",
+    "date": "2025-12-13",
+    "largeur": 8256,
+    "hauteur": 5504,
+    "page": "https://commons.wikimedia.org/wiki/File:Family%2C_friends%2C_and_former_colleagues_gathered_to_pay_tribute_to_Brigadier_General_(Retired)_James_%E2%80%9CMike%E2%80%9D_Caldwell_at_the_Camp_Withycombe_auditorium_in_Happy_Valley%2C_Oregon_on_December_13%2C_2025_-_25.jpg",
+    "visages": 1,
+    "nettete": 37.2,
+    "visage_part": 0.05,
+    "statut": "molle",
+    "note": 36.2,
+    "deja_utilisee": false,
+    "rang": 39
+   },
+   {
+    "fichier": "File:Family, friends, and former colleagues gathered to pay tribute to Brigadier General (Retired) James “Mike” Caldwell at the Camp Withycombe auditorium in Happy Valley, Oregon on December 13, 2025 - 26.jpg",
+    "licence": "CC BY 4.0",
+    "auteur": "Oregon National Guard",
+    "date": "2025-12-13",
+    "largeur": 8256,
+    "hauteur": 5504,
+    "page": "https://commons.wikimedia.org/wiki/File:Family%2C_friends%2C_and_former_colleagues_gathered_to_pay_tribute_to_Brigadier_General_(Retired)_James_%E2%80%9CMike%E2%80%9D_Caldwell_at_the_Camp_Withycombe_auditorium_in_Happy_Valley%2C_Oregon_on_December_13%2C_2025_-_26.jpg",
+    "visages": 1,
+    "nettete": 37.2,
+    "visage_part": 0.05,
+    "statut": "molle",
+    "note": 36.2,
+    "deja_utilisee": false,
+    "rang": 40
+   },
+   {
+    "fichier": "File:Family, friends, and former colleagues gathered to pay tribute to Brigadier General (Retired) James “Mike” Caldwell at the Camp Withycombe auditorium in Happy Valley, Oregon on December 13, 2025 - 27.jpg",
+    "licence": "CC BY 4.0",
+    "auteur": "Oregon National Guard",
+    "date": "2025-12-13",
+    "largeur": 8256,
+    "hauteur": 5504,
+    "page": "https://commons.wikimedia.org/wiki/File:Family%2C_friends%2C_and_former_colleagues_gathered_to_pay_tribute_to_Brigadier_General_(Retired)_James_%E2%80%9CMike%E2%80%9D_Caldwell_at_the_Camp_Withycombe_auditorium_in_Happy_Valley%2C_Oregon_on_December_13%2C_2025_-_27.jpg",
+    "visages": 1,
+    "nettete": 37.2,
+    "visage_part": 0.05,
+    "statut": "molle",
+    "note": 36.2,
+    "deja_utilisee": false,
+    "rang": 41
+   },
+   {
+    "fichier": "File:Family, friends, and former colleagues gathered to pay tribute to Brigadier General (Retired) James “Mike” Caldwell at the Camp Withycombe auditorium in Happy Valley, Oregon on December 13, 2025 - 28.jpg",
+    "licence": "CC BY 4.0",
+    "auteur": "Oregon National Guard",
+    "date": "2025-12-13",
+    "largeur": 8256,
+    "hauteur": 5504,
+    "page": "https://commons.wikimedia.org/wiki/File:Family%2C_friends%2C_and_former_colleagues_gathered_to_pay_tribute_to_Brigadier_General_(Retired)_James_%E2%80%9CMike%E2%80%9D_Caldwell_at_the_Camp_Withycombe_auditorium_in_Happy_Valley%2C_Oregon_on_December_13%2C_2025_-_28.jpg",
+    "visages": 1,
+    "nettete": 37.2,
+    "visage_part": 0.05,
+    "statut": "molle",
+    "note": 36.2,
+    "deja_utilisee": false,
+    "rang": 42
+   },
+   {
+    "fichier": "File:Family, friends, and former colleagues gathered to pay tribute to Brigadier General (Retired) James “Mike” Caldwell at the Camp Withycombe auditorium in Happy Valley, Oregon on December 13, 2025 - 3.jpg",
+    "licence": "CC BY 4.0",
+    "auteur": "Oregon National Guard",
+    "date": "2025-12-13",
+    "largeur": 8256,
+    "hauteur": 5504,
+    "page": "https://commons.wikimedia.org/wiki/File:Family%2C_friends%2C_and_former_colleagues_gathered_to_pay_tribute_to_Brigadier_General_(Retired)_James_%E2%80%9CMike%E2%80%9D_Caldwell_at_the_Camp_Withycombe_auditorium_in_Happy_Valley%2C_Oregon_on_December_13%2C_2025_-_3.jpg",
+    "visages": 1,
+    "nettete": 37.2,
+    "visage_part": 0.05,
+    "statut": "molle",
+    "note": 36.2,
+    "deja_utilisee": false,
+    "rang": 43
+   },
+   {
+    "fichier": "File:Family, friends, and former colleagues gathered to pay tribute to Brigadier General (Retired) James “Mike” Caldwell at the Camp Withycombe auditorium in Happy Valley, Oregon on December 13, 2025 - 5.jpg",
+    "licence": "CC BY 4.0",
+    "auteur": "Oregon National Guard",
+    "date": "2025-12-13",
+    "largeur": 8256,
+    "hauteur": 5504,
+    "page": "https://commons.wikimedia.org/wiki/File:Family%2C_friends%2C_and_former_colleagues_gathered_to_pay_tribute_to_Brigadier_General_(Retired)_James_%E2%80%9CMike%E2%80%9D_Caldwell_at_the_Camp_Withycombe_auditorium_in_Happy_Valley%2C_Oregon_on_December_13%2C_2025_-_5.jpg",
+    "visages": 1,
+    "nettete": 37.2,
+    "visage_part": 0.05,
+    "statut": "molle",
+    "note": 36.2,
+    "deja_utilisee": false,
+    "rang": 44
+   },
+   {
+    "fichier": "File:Family, friends, and former colleagues gathered to pay tribute to Brigadier General (Retired) James “Mike” Caldwell at the Camp Withycombe auditorium in Happy Valley, Oregon on December 13, 2025 - 6.jpg",
+    "licence": "CC BY 4.0",
+    "auteur": "Oregon National Guard",
+    "date": "2025-12-13",
+    "largeur": 8256,
+    "hauteur": 5504,
+    "page": "https://commons.wikimedia.org/wiki/File:Family%2C_friends%2C_and_former_colleagues_gathered_to_pay_tribute_to_Brigadier_General_(Retired)_James_%E2%80%9CMike%E2%80%9D_Caldwell_at_the_Camp_Withycombe_auditorium_in_Happy_Valley%2C_Oregon_on_December_13%2C_2025_-_6.jpg",
+    "visages": 1,
+    "nettete": 37.2,
+    "visage_part": 0.05,
+    "statut": "molle",
+    "note": 36.2,
+    "deja_utilisee": false,
+    "rang": 45
+   },
+   {
+    "fichier": "File:Family, friends, and former colleagues gathered to pay tribute to Brigadier General (Retired) James “Mike” Caldwell at the Camp Withycombe auditorium in Happy Valley, Oregon on December 13, 2025 - 7.jpg",
+    "licence": "CC BY 4.0",
+    "auteur": "Oregon National Guard",
+    "date": "2025-12-13",
+    "largeur": 8256,
+    "hauteur": 5504,
+    "page": "https://commons.wikimedia.org/wiki/File:Family%2C_friends%2C_and_former_colleagues_gathered_to_pay_tribute_to_Brigadier_General_(Retired)_James_%E2%80%9CMike%E2%80%9D_Caldwell_at_the_Camp_Withycombe_auditorium_in_Happy_Valley%2C_Oregon_on_December_13%2C_2025_-_7.jpg",
+    "visages": 1,
+    "nettete": 37.2,
+    "visage_part": 0.05,
+    "statut": "molle",
+    "note": 36.2,
+    "deja_utilisee": false,
+    "rang": 46
+   },
+   {
+    "fichier": "File:Family, friends, and former colleagues gathered to pay tribute to Brigadier General (Retired) James “Mike” Caldwell at the Camp Withycombe auditorium in Happy Valley, Oregon on December 13, 2025 - 8.jpg",
+    "licence": "CC BY 4.0",
+    "auteur": "Oregon National Guard",
+    "date": "2025-12-13",
+    "largeur": 8256,
+    "hauteur": 5504,
+    "page": "https://commons.wikimedia.org/wiki/File:Family%2C_friends%2C_and_former_colleagues_gathered_to_pay_tribute_to_Brigadier_General_(Retired)_James_%E2%80%9CMike%E2%80%9D_Caldwell_at_the_Camp_Withycombe_auditorium_in_Happy_Valley%2C_Oregon_on_December_13%2C_2025_-_8.jpg",
+    "visages": 1,
+    "nettete": 37.2,
+    "visage_part": 0.05,
+    "statut": "molle",
+    "note": 36.2,
+    "deja_utilisee": false,
+    "rang": 47
+   },
+   {
+    "fichier": "File:Family, friends, and former colleagues gathered to pay tribute to Brigadier General (Retired) James “Mike” Caldwell at the Camp Withycombe auditorium in Happy Valley, Oregon on December 13, 2025 - 9.jpg",
+    "licence": "CC BY 4.0",
+    "auteur": "Oregon National Guard",
+    "date": "2025-12-13",
+    "largeur": 8256,
+    "hauteur": 5504,
+    "page": "https://commons.wikimedia.org/wiki/File:Family%2C_friends%2C_and_former_colleagues_gathered_to_pay_tribute_to_Brigadier_General_(Retired)_James_%E2%80%9CMike%E2%80%9D_Caldwell_at_the_Camp_Withycombe_auditorium_in_Happy_Valley%2C_Oregon_on_December_13%2C_2025_-_9.jpg",
+    "visages": 1,
+    "nettete": 37.2,
+    "visage_part": 0.05,
+    "statut": "molle",
+    "note": 36.2,
+    "deja_utilisee": false,
+    "rang": 48
    },
    {
     "fichier": "File:Mike James (basketball, born 1990) 55 Anadolu Efes TBSL 20260927 (4).JPG",
@@ -13492,6 +13460,70 @@
     "visage_part": 0.068,
     "statut": "molle",
     "note": 36.1,
+    "deja_utilisee": false,
+    "rang": 49
+   },
+   {
+    "fichier": "File:Family, friends, and former colleagues gathered to pay tribute to Brigadier General (Retired) James “Mike” Caldwell at the Camp Withycombe auditorium in Happy Valley, Oregon on December 13, 2025 - 15.jpg",
+    "licence": "CC BY 4.0",
+    "auteur": "Oregon National Guard",
+    "date": "2025-12-13",
+    "largeur": 1500,
+    "hauteur": 1000,
+    "page": "https://commons.wikimedia.org/wiki/File:Family%2C_friends%2C_and_former_colleagues_gathered_to_pay_tribute_to_Brigadier_General_(Retired)_James_%E2%80%9CMike%E2%80%9D_Caldwell_at_the_Camp_Withycombe_auditorium_in_Happy_Valley%2C_Oregon_on_December_13%2C_2025_-_15.jpg",
+    "visages": 1,
+    "nettete": 37.2,
+    "visage_part": 0.05,
+    "statut": "trop petite",
+    "note": 29.5,
+    "deja_utilisee": false,
+    "rang": 50
+   },
+   {
+    "fichier": "File:Family, friends, and former colleagues gathered to pay tribute to Brigadier General (Retired) James “Mike” Caldwell at the Camp Withycombe auditorium in Happy Valley, Oregon on December 13, 2025 - 17.jpg",
+    "licence": "CC BY 4.0",
+    "auteur": "Oregon National Guard",
+    "date": "2025-12-13",
+    "largeur": 1500,
+    "hauteur": 1000,
+    "page": "https://commons.wikimedia.org/wiki/File:Family%2C_friends%2C_and_former_colleagues_gathered_to_pay_tribute_to_Brigadier_General_(Retired)_James_%E2%80%9CMike%E2%80%9D_Caldwell_at_the_Camp_Withycombe_auditorium_in_Happy_Valley%2C_Oregon_on_December_13%2C_2025_-_17.jpg",
+    "visages": 1,
+    "nettete": 37.2,
+    "visage_part": 0.05,
+    "statut": "trop petite",
+    "note": 29.5,
+    "deja_utilisee": false,
+    "rang": 51
+   },
+   {
+    "fichier": "File:Family, friends, and former colleagues gathered to pay tribute to Brigadier General (Retired) James “Mike” Caldwell at the Camp Withycombe auditorium in Happy Valley, Oregon on December 13, 2025 - 29.jpg",
+    "licence": "CC BY 4.0",
+    "auteur": "Oregon National Guard",
+    "date": "2025-12-13",
+    "largeur": 1500,
+    "hauteur": 1000,
+    "page": "https://commons.wikimedia.org/wiki/File:Family%2C_friends%2C_and_former_colleagues_gathered_to_pay_tribute_to_Brigadier_General_(Retired)_James_%E2%80%9CMike%E2%80%9D_Caldwell_at_the_Camp_Withycombe_auditorium_in_Happy_Valley%2C_Oregon_on_December_13%2C_2025_-_29.jpg",
+    "visages": 1,
+    "nettete": 37.2,
+    "visage_part": 0.05,
+    "statut": "trop petite",
+    "note": 29.5,
+    "deja_utilisee": false,
+    "rang": 52
+   },
+   {
+    "fichier": "File:Family, friends, and former colleagues gathered to pay tribute to Brigadier General (Retired) James “Mike” Caldwell at the Camp Withycombe auditorium in Happy Valley, Oregon on December 13, 2025 - 4.jpg",
+    "licence": "CC BY 4.0",
+    "auteur": "Oregon National Guard",
+    "date": "2025-12-13",
+    "largeur": 1500,
+    "hauteur": 1000,
+    "page": "https://commons.wikimedia.org/wiki/File:Family%2C_friends%2C_and_former_colleagues_gathered_to_pay_tribute_to_Brigadier_General_(Retired)_James_%E2%80%9CMike%E2%80%9D_Caldwell_at_the_Camp_Withycombe_auditorium_in_Happy_Valley%2C_Oregon_on_December_13%2C_2025_-_4.jpg",
+    "visages": 1,
+    "nettete": 37.2,
+    "visage_part": 0.05,
+    "statut": "trop petite",
+    "note": 29.5,
     "deja_utilisee": false,
     "rang": 53
    },
@@ -13514,7 +13546,7 @@
   ]
  },
  "Théo Maledon": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": [
    {
     "fichier": "File:Théo Maledon 12 Real Madrid Baloncesto Euroleague 20260929 (3).JPG",
@@ -14047,11 +14079,11 @@
   ]
  },
  "Elie Okobo": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": []
  },
  "Mathias Lessort": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": [
    {
     "fichier": "File:Mathias Lessort 4.jpg",
@@ -14072,11 +14104,11 @@
   ]
  },
  "Edgar Sneed": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": []
  },
  "TJ Shorts": {
-  "mis_a_jour": "2026-11-16",
+  "mis_a_jour": "2026-11-23",
   "photos": [
    {
     "fichier": "File:20250624 230458 Paris Basketball Champions de Betclic Elite 2024 2025 - TJ Shorts, Tyson Ward et Sébastian Herrera avec le trophée.jpg",
